@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="vi" data-home="/">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wsmnxD6kqdZZ/V2wQ85d92sMux2lvh7NN1y5/Y5SS5c=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>ATKD Coding</title>
+  <meta name="description" content="Lead engineer. Mobile → game indie → hệ thống → AI.">
+  <link rel="canonical" href="https://atkd1890.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ATKD Coding">
+  <meta property="og:title" content="ATKD Coding">
+  <meta property="og:description" content="Lead engineer. Mobile → game indie → hệ thống → AI.">
+  <meta property="og:url" content="https://atkd1890.github.io/">
+  <meta property="og:image" content="https://atkd1890.github.io/og/index.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ATKD Coding">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"ATKD Coding","url":"https://atkd1890.github.io/","inLanguage":"vi","description":"Lead engineer. Mobile → game indie → hệ thống → AI."},{"@type":"Person","name":"ATKD Coding","url":"https://atkd1890.github.io","sameAs":["https://atkd1890.me","https://github.com/atkd1890"]}]}</script>
+  <link rel="alternate" hreflang="vi" href="https://atkd1890.github.io/">
+  <link rel="alternate" hreflang="en" href="https://atkd1890.github.io/en/">
+  <link rel="alternate" hreflang="ja" href="https://atkd1890.github.io/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://atkd1890.github.io/">
+  <link rel="alternate" type="application/atom+xml" title="ATKD Coding" href="/feed.xml">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f5f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script type="module" src="/assets/js/craft.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Bỏ qua tới nội dung</a>
+  <header class="titlebar">
+    <a class="titlebar-label" href="/">~/atkd-coding — zsh<span class="visually-hidden"> · Trang chủ</span></a>
+    <div class="titlebar-right">
+      
+      <nav class="sections" aria-label="Các mục">
+        <a href="#trajectory">hành trình</a><a href="#work">dự án</a><a href="#signals">số liệu</a><a href="#stream">bài viết</a><a href="#lab">lab</a>
+      </nav>
+      
+      <nav class="langs" aria-label="Đổi ngôn ngữ">
+        <a href="/" hreflang="vi" lang="vi" aria-current="page"><span aria-hidden="true">VI</span><span class="visually-hidden">Tiếng Việt</span></a><a href="/en/" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></a><a href="/ja/" hreflang="ja" lang="ja"><span aria-hidden="true">JA</span><span class="visually-hidden">日本語</span></a>
+      </nav>
+      <div class="controls" data-js hidden>
+        <button type="button" class="ctl ctl-wide" data-palette-open aria-keyshortcuts="Meta+K Control+K"><kbd>⌘K</kbd><span class="visually-hidden"> bảng lệnh</span></button>
+        <button type="button" class="ctl" data-sound-toggle aria-pressed="false" aria-label="Âm thanh">
+          <svg data-sound-off width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l4 6M21 9l-4 6"/></svg>
+          <svg data-sound-on hidden width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+        </button>
+        <button type="button" class="ctl" data-theme-toggle data-label-light="Chuyển sang giao diện sáng" data-label-dark="Chuyển sang giao diện tối" aria-label="Chuyển sang giao diện tối">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap wide">
+    <section class="hero" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <p class="prompt">whoami</p>
+    <div class="hero-id">
+      <div class="mark" aria-hidden="true">&lt;CO/&gt;</div>
+      <h1 id="hero-title">ATKD Coding</h1>
+    </div>
+    <p class="comment">Lead engineer. Mobile → game indie → hệ thống → AI.</p>
+    
+    <p class="now">
+      <span class="now-dot" aria-hidden="true"></span>
+      <span class="label">đang làm:</span>
+      <a href="#work-deal-hunters">deal-hunters</a>
+    </p>
+    
+    <a class="cta" href="#trajectory"><span>cat trajectory.md</span><span class="cursor" aria-hidden="true"></span></a>
+  </div>
+  
+<svg class="decor" aria-hidden="true" focusable="false" viewBox="0 0 390 190" preserveAspectRatio="xMidYMax slice">
+  <g style="fill: var(--rack)"><rect x="0" y="0" width="44" height="190"/><rect x="50" y="14" width="44" height="176"/><rect x="296" y="14" width="44" height="176"/><rect x="346" y="0" width="44" height="190"/></g>
+  <g fill="none" stroke-width="4" stroke-dasharray="4 7"><path d="M12 8 V186 M64 22 V186 M308 22 V186 M358 8 V186" style="stroke: var(--prompt)"/><path d="M30 12 V186 M80 26 V186 M326 26 V186 M376 12 V186" style="stroke: var(--hash)" stroke-dasharray="4 15"/></g>
+  <ellipse cx="195" cy="92" rx="130" ry="70" opacity=".3" style="fill: var(--accent); filter: blur(24px)"/>
+  <rect x="98" y="166" width="194" height="24" style="fill: var(--desk)"/>
+  <rect x="134" y="36" width="122" height="88" stroke-width="2" style="fill: var(--mon); stroke: var(--accent)"/>
+  <g stroke-width="4"><path d="M144 50 H190 M144 62 H176" style="stroke: var(--prompt)"/><path d="M154 74 H226 M154 86 H204" style="stroke: var(--accent)"/><path d="M144 98 H214 M144 110 H168" style="stroke: var(--hash)"/></g>
+  <rect x="186" y="124" width="18" height="44" style="fill: var(--desk)"/>
+  <path d="M154 190 C156 150 174 134 195 134 C216 134 234 150 236 190Z" style="fill: var(--man)"/>
+  <circle cx="195" cy="120" r="18" style="fill: var(--man)"/>
+  <path d="M177 118 C177 92 213 92 213 118" fill="none" stroke-width="4" style="stroke: var(--accent)"/>
+</svg>
+
+</section>
+
+<section class="section" id="trajectory" aria-labelledby="trajectory-title">
+  <p class="prompt">cat trajectory.md</p>
+  <h2 id="trajectory-title">Hành trình</h2>
+  <ol class="eras">
+    <li class="era era-mobile">
+      <div class="era-head">
+        <span class="name">mobile</span>
+        <span class="years todo">TODO</span>
+      </div>
+      <div class="stack">Obj-C · Swift · Android · React Native</div>
+      <p class="todo">TODO: one line on what was built.</p>
+      <div class="era-foot">
+        <span class="count">0 dự án</span>
+        
+        <span>-&gt; demo-mobile-1</span>
+        
+        <span class="badge badge-hash">dữ liệu mẫu</span>
+      </div>
+    </li>
+    <li class="era era-indie-game">
+      <div class="era-head">
+        <span class="name">game indie</span>
+        <span class="years todo">TODO</span>
+      </div>
+      <div class="stack">Unity · Lua</div>
+      <p class="todo">TODO: one line on what was built.</p>
+      <div class="era-foot">
+        <span class="count">1 dự án</span>
+        
+        <span>-&gt; <a href="#work-mmo-ui-kit">mmo-ui-kit</a></span>
+        
+        
+      </div>
+    </li>
+    <li class="era era-system">
+      <div class="era-head">
+        <span class="name">hệ thống</span>
+        <span class="years todo">TODO</span>
+      </div>
+      <div class="stack">Node · PHP · Python · MySQL · AWS · GCP</div>
+      <p class="todo">TODO: one line on what was built.</p>
+      <div class="era-foot">
+        <span class="count">3 dự án</span>
+        
+        <span>-&gt; <a href="#work-atkd-ui">atkd-ui</a></span>
+        
+        
+      </div>
+    </li>
+    <li class="era era-ai">
+      <div class="era-head">
+        <span class="name">AI</span>
+        <span class="years">2026–</span>
+      </div>
+      <div class="stack">TypeScript · Python · agents</div>
+      <p class="todo">TODO: one line on what was built.</p>
+      <div class="era-foot">
+        <span class="count">2 dự án</span>
+        
+        <span>-&gt; <a href="#work-atkd-os">atkd-os</a></span>
+        
+        
+      </div>
+    </li>
+    
+  </ol>
+</section>
+
+<section class="section" id="work" aria-labelledby="work-title">
+  <p class="prompt">ls work/ --featured</p>
+  <h2 id="work-title">Dự án tiêu biểu</h2>
+  <div class="cards">
+    
+    <article class="card era-ai" id="work-atkd-os" aria-labelledby="work-atkd-os-title">
+      <div class="card-head">
+        <h3 id="work-atkd-os-title">atkd-os</h3>
+        <span class="era-label">AI</span>
+      </div>
+      <p>Lab AI cá nhân chạy trên một máy Mac và một máy GPU</p>
+      <div class="meta-line">2026– · đang làm
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">thẻ</span><span class="badge badge-prompt">case study</span>
+      </div>
+    </article>
+    
+    <article class="card era-ai" id="work-signal-desk" aria-labelledby="work-signal-desk-title">
+      <div class="card-head">
+        <h3 id="work-signal-desk-title">signal-desk</h3>
+        <span class="era-label">AI</span>
+      </div>
+      <p>Bot tín hiệu cho tài chính cá nhân</p>
+      <div class="meta-line">Python · 2026– · đang chạy
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">thẻ</span><span class="badge badge-prompt">case study</span>
+      </div>
+    </article>
+    
+    <article class="card era-system" id="work-atkd-ui" aria-labelledby="work-atkd-ui-title">
+      <div class="card-head">
+        <h3 id="work-atkd-ui-title">atkd-ui</h3>
+        <span class="era-label">hệ thống</span>
+      </div>
+      <p>Design system dùng chung cho mọi repo trong tài khoản</p>
+      <div class="meta-line">CSS · 2026– · đang chạy
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">thẻ</span><span class="badge badge-prompt">case study</span>
+      </div>
+    </article>
+    
+    <article class="card era-system" id="work-deal-hunters" aria-labelledby="work-deal-hunters-title">
+      <div class="card-head">
+        <h3 id="work-deal-hunters-title">deal-hunters</h3>
+        <span class="era-label">hệ thống</span>
+      </div>
+      <p>Nhóm bot tự động hoá tài chính cá nhân</p>
+      <div class="meta-line">Python · 2026– · đang chạy
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">thẻ</span>
+      </div>
+    </article>
+    
+    <article class="card era-system" id="work-shift-board" aria-labelledby="work-shift-board-title">
+      <div class="card-head">
+        <h3 id="work-shift-board-title">shift-board</h3>
+        <span class="era-label">hệ thống</span>
+      </div>
+      <p>Sản phẩm chấm công và xếp ca làm freelance cho một khách hàng doanh nghiệp</p>
+      <div class="meta-line">JavaScript · 2026 · đã ra mắt
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">thẻ</span>
+      </div>
+    </article>
+    
+    <article class="card era-indie-game" id="work-mmo-ui-kit" aria-labelledby="work-mmo-ui-kit-title">
+      <div class="card-head">
+        <h3 id="work-mmo-ui-kit-title">mmo-ui-kit</h3>
+        <span class="era-label">game indie</span>
+      </div>
+      <p>Bộ UI và script cho client một game MMO</p>
+      <div class="meta-line">Lua · 2016–2020 · lưu trữ
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">thẻ</span>
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+<section class="section" id="signals" aria-labelledby="signals-title">
+  <p class="prompt">gh stats --aggregate</p>
+  <div class="section-head">
+    <h2 id="signals-title">Số liệu</h2>
+    <span class="comment">Actions cập nhật hằng ngày</span>
+  </div>
+  <div class="signals-body">
+    <div class="tiles">
+      <div class="tile"><span class="value">309</span><span class="label">lượt đóng góp, 12 tháng qua</span></div>
+      <div class="tile"><span class="value">43</span><span class="label">ngày có hoạt động, 12 tháng qua</span></div>
+      <div class="tile"><span class="value">312</span><span class="label">lượt đóng góp, từ trước tới nay</span></div>
+      <div class="tile"><span class="value">6</span><span class="label">dự án có số liệu trực tiếp</span></div>
+    </div>
+    <div class="langs">
+      <div class="lang-bar" role="img" aria-label="Ngôn ngữ trong các dự án: JavaScript 25.1%, Python 22.6%, TypeScript 20.3%, CSS 9.6%, Lua 8.7%, Other 13.7%">
+        <span style="width: 25.1%"></span><span style="width: 22.6%"></span><span style="width: 20.3%"></span><span style="width: 9.6%"></span><span style="width: 8.7%"></span><span style="width: 13.7%"></span>
+      </div>
+      <ul class="lang-legend" aria-hidden="true">
+        <li>JavaScript <span class="pct">25.1%</span></li><li>Python <span class="pct">22.6%</span></li><li>TypeScript <span class="pct">20.3%</span></li><li>CSS <span class="pct">9.6%</span></li><li>Lua <span class="pct">8.7%</span></li><li>Other <span class="pct">13.7%</span></li>
+      </ul>
+      
+      <figure class="heatmap">
+        <div class="heatmap-grid" role="img" aria-label="309 lượt đóng góp trong 43 ngày, 52 tuần qua"><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l1"></span><span class="l4"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l2"></span><span class="l1"></span></div>
+        <figcaption>52 tuần qua · đóng góp public + private, chỉ có con số</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="duo">
+  <section class="section" id="stream" aria-labelledby="stream-title">
+    <p class="prompt">git log --all --oneline</p>
+    <h2 id="stream-title">Bài viết</h2>
+    <ol class="stream">
+      
+      <li class="stream-item stream-long">
+        <span class="stream-type">phân tích sâu</span>
+        <a class="stream-title" href="/blog/github-native-portfolio/">Dựng portfolio trên GitHub khi phần lớn công việc là private</a>
+        <p class="stream-summary">Phần lớn những gì mình làm nằm trong repo private và dưới NDA. Đây là cách mình dựng một portfolio trên GitHub vẫn cho thấy đủ bốn giai đoạn của nghề, mà không để lộ thứ gì không được lộ.</p>
+        <span class="stream-meta"><time datetime="2026-11-12">12 thg 11, 2026</time> · AI hỗ trợ viết</span>
+      </li>
+      
+    </ol>
+    <p><a href="/blog/">-&gt; Blog</a></p>
+    
+  </section>
+
+  <div>
+    <section class="section" id="tools" aria-labelledby="tools-title">
+      <p class="prompt">ls tools/ playground/</p>
+      <h2 id="tools-title">Công cụ &amp; sân chơi</h2>
+      
+      <p class="comment empty">Chưa có công cụ nào. Các tool HTML một file làm cùng AI sẽ được liệt kê ở đây.</p>
+      
+    </section>
+
+    <section class="section" id="lab" aria-labelledby="lab-title">
+      <p class="prompt">lab bench --latest</p>
+      <h2 id="lab-title">Lab</h2>
+      <p class="comment empty">Benchmark đang chuẩn bị: mỗi model mới dựng cùng một prototype game nhỏ theo một đề bài cố định.</p>
+      <p><a href="/lab/">-&gt; Xem lab</a></p>
+    </section>
+  </div>
+</div>
+
+  </main>
+  <footer class="wrap wide site-footer">
+    <p class="prompt">cat links.txt</p>
+    <nav aria-label="atkd1890">
+      <a href="https://atkd1890.me">atkd1890.me</a>
+      <a href="https://github.com/atkd1890">GitHub</a>
+      <a href="mailto:hi@atkd1890.me">hi@atkd1890.me</a>
+      <a href="/feed.xml">RSS</a>
+      <a href="/uses/">/uses</a>
+      <a href="/colophon/">/colophon</a>
+    </nav>
+    <p class="meta">
+      Nội dung <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Code MIT ·
+      Build <time datetime="2026-12-05T05:59:20.651Z">2026-12-05</time>
+      <span data-js hidden>· <button type="button" class="linklike" data-help-open>nhấn ? để xem phím tắt</button></span>
+      · Dữ liệu live, 312 lượt đóng góp
+    </p>
+  </footer>
+  <dialog id="palette" class="dialog palette" aria-label="bảng lệnh">
+    <div class="pal-input">
+      <span aria-hidden="true">$</span>
+      <label for="pal-q" class="visually-hidden">Tìm trang, bài viết, dự án và thao tác</label>
+      <input id="pal-q" type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="đi tới, tìm bài, bật tắt…">
+      <form method="dialog"><button type="submit" class="ctl">esc<span class="visually-hidden"> đóng</span></button></form>
+    </div>
+    <ul id="pal-list" role="listbox" aria-label="Kết quả" data-no-match="Không có kết quả." data-search-group="Blog"></ul>
+    <p class="pal-foot">↑↓ di chuyển · ↵ mở · esc đóng · ? phím tắt</p>
+  </dialog>
+  <dialog id="shortcuts" class="dialog" aria-labelledby="shortcuts-title">
+    <h2 id="shortcuts-title">Phím tắt</h2>
+    <dl class="keys">
+      <dt><kbd>⌘K</kbd> / <kbd>Ctrl K</kbd></dt><dd>Bảng lệnh</dd>
+      <dt><kbd>/</kbd></dt><dd>Tìm kiếm (bảng lệnh)</dd>
+      <dt><kbd>g</kbd> <kbd>h</kbd></dt><dd>Trang chủ</dd>
+      <dt><kbd>g</kbd> <kbd>w</kbd></dt><dd>Dự án tiêu biểu</dd>
+      <dt><kbd>g</kbd> <kbd>s</kbd></dt><dd>Số liệu</dd>
+      <dt><kbd>g</kbd> <kbd>b</kbd></dt><dd>Blog</dd>
+      <dt><kbd>?</kbd></dt><dd>Danh sách này</dd>
+      <dt><kbd>esc</kbd></dt><dd>Đóng</dd>
+    </dl>
+    <form method="dialog"><button type="submit" class="ctl ctl-wide">đóng</button></form>
+  </dialog>
+  <script type="application/json" id="palette-items">[{"id":"go-home","group":"Đi tới","label":"Trang chủ","href":"/","hint":"g h","keywords":"home top start"},{"id":"go-trajectory","group":"Đi tới","label":"Hành trình","href":"/#trajectory","hint":"","keywords":"trajectory eras timeline history"},{"id":"go-work","group":"Đi tới","label":"Dự án tiêu biểu","href":"/#work","hint":"g w","keywords":"work projects codenames"},{"id":"go-signals","group":"Đi tới","label":"Số liệu","href":"/#signals","hint":"g s","keywords":"signals stats heatmap languages contributions"},{"id":"go-stream","group":"Đi tới","label":"Bài viết","href":"/#stream","hint":"","keywords":"stream latest posts"},{"id":"go-blog","group":"Đi tới","label":"Blog","href":"/blog/","hint":"g b","keywords":"blog posts til links archive"},{"id":"go-tools","group":"Đi tới","label":"Công cụ & sân chơi","href":"/tools/","hint":"","keywords":"tools playground demos libraries"},{"id":"go-lab","group":"Đi tới","label":"Lab","href":"/lab/","hint":"","keywords":"lab benchmark ai experiments os agents"},{"id":"go-uses","group":"Đi tới","label":"Uses: công cụ đang dùng","href":"/uses/","hint":"","keywords":"uses setup stack editor hardware"},{"id":"go-colophon","group":"Đi tới","label":"Colophon: site dựng thế nào","href":"/colophon/","hint":"","keywords":"colophon how built stack pipeline adr license"},{"id":"work-atkd-os","group":"Dự án","label":"atkd-os","href":"/#work-atkd-os"},{"id":"work-signal-desk","group":"Dự án","label":"signal-desk","href":"/#work-signal-desk"},{"id":"work-atkd-ui","group":"Dự án","label":"atkd-ui","href":"/#work-atkd-ui"},{"id":"work-deal-hunters","group":"Dự án","label":"deal-hunters","href":"/#work-deal-hunters"},{"id":"work-shift-board","group":"Dự án","label":"shift-board","href":"/#work-shift-board"},{"id":"work-mmo-ui-kit","group":"Dự án","label":"mmo-ui-kit","href":"/#work-mmo-ui-kit"},{"id":"act-theme","group":"Thao tác","label":"Đổi giao diện sáng/tối","action":"theme","keywords":"theme dark light mode"},{"id":"act-sound","group":"Thao tác","label":"Bật/tắt âm thanh","action":"sound","keywords":"sound audio mute"},{"id":"act-help","group":"Thao tác","label":"Phím tắt","action":"help","hint":"?","keywords":"keys help shortcuts"},{"id":"out-hub","group":"Liên kết","label":"atkd1890.me","href":"https://atkd1890.me","keywords":"hub personas"},{"id":"out-github","group":"Liên kết","label":"GitHub","href":"https://github.com/atkd1890"},{"id":"out-mail","group":"Liên kết","label":"hi@atkd1890.me","href":"mailto:hi@atkd1890.me","keywords":"email contact"}]</script>
+</body>
+</html>

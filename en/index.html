@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en" data-home="/en/">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wsmnxD6kqdZZ/V2wQ85d92sMux2lvh7NN1y5/Y5SS5c=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>ATKD Coding</title>
+  <meta name="description" content="Lead engineer. Mobile → indie games → systems → AI.">
+  <link rel="canonical" href="https://atkd1890.github.io/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ATKD Coding">
+  <meta property="og:title" content="ATKD Coding">
+  <meta property="og:description" content="Lead engineer. Mobile → indie games → systems → AI.">
+  <meta property="og:url" content="https://atkd1890.github.io/en/">
+  <meta property="og:image" content="https://atkd1890.github.io/og/en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ATKD Coding">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"ATKD Coding","url":"https://atkd1890.github.io/en/","inLanguage":"en","description":"Lead engineer. Mobile → indie games → systems → AI."},{"@type":"Person","name":"ATKD Coding","url":"https://atkd1890.github.io","sameAs":["https://atkd1890.me","https://github.com/atkd1890"]}]}</script>
+  <link rel="alternate" hreflang="vi" href="https://atkd1890.github.io/">
+  <link rel="alternate" hreflang="en" href="https://atkd1890.github.io/en/">
+  <link rel="alternate" hreflang="ja" href="https://atkd1890.github.io/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://atkd1890.github.io/">
+  <link rel="alternate" type="application/atom+xml" title="ATKD Coding" href="/feed.xml">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f5f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script type="module" src="/assets/js/craft.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="titlebar">
+    <a class="titlebar-label" href="/en/">~/atkd-coding — zsh<span class="visually-hidden"> · Home</span></a>
+    <div class="titlebar-right">
+      
+      <nav class="sections" aria-label="Sections">
+        <a href="#trajectory">trajectory</a><a href="#work">work</a><a href="#signals">signals</a><a href="#stream">stream</a><a href="#lab">lab</a>
+      </nav>
+      
+      <nav class="langs" aria-label="Change language">
+        <a href="/" hreflang="vi" lang="vi"><span aria-hidden="true">VI</span><span class="visually-hidden">Tiếng Việt</span></a><a href="/en/" hreflang="en" lang="en" aria-current="page"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></a><a href="/ja/" hreflang="ja" lang="ja"><span aria-hidden="true">JA</span><span class="visually-hidden">日本語</span></a>
+      </nav>
+      <div class="controls" data-js hidden>
+        <button type="button" class="ctl ctl-wide" data-palette-open aria-keyshortcuts="Meta+K Control+K"><kbd>⌘K</kbd><span class="visually-hidden"> command palette</span></button>
+        <button type="button" class="ctl" data-sound-toggle aria-pressed="false" aria-label="Sound">
+          <svg data-sound-off width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l4 6M21 9l-4 6"/></svg>
+          <svg data-sound-on hidden width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+        </button>
+        <button type="button" class="ctl" data-theme-toggle data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" aria-label="Switch to dark theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap wide">
+    <section class="hero" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <p class="prompt">whoami</p>
+    <div class="hero-id">
+      <div class="mark" aria-hidden="true">&lt;CO/&gt;</div>
+      <h1 id="hero-title">ATKD Coding</h1>
+    </div>
+    <p class="comment">Lead engineer. Mobile → indie games → systems → AI.</p>
+    
+    <p class="now">
+      <span class="now-dot" aria-hidden="true"></span>
+      <span class="label">now shipping:</span>
+      <a href="#work-deal-hunters">deal-hunters</a>
+    </p>
+    
+    <a class="cta" href="#trajectory"><span>cat trajectory.md</span><span class="cursor" aria-hidden="true"></span></a>
+  </div>
+  
+<svg class="decor" aria-hidden="true" focusable="false" viewBox="0 0 390 190" preserveAspectRatio="xMidYMax slice">
+  <g style="fill: var(--rack)"><rect x="0" y="0" width="44" height="190"/><rect x="50" y="14" width="44" height="176"/><rect x="296" y="14" width="44" height="176"/><rect x="346" y="0" width="44" height="190"/></g>
+  <g fill="none" stroke-width="4" stroke-dasharray="4 7"><path d="M12 8 V186 M64 22 V186 M308 22 V186 M358 8 V186" style="stroke: var(--prompt)"/><path d="M30 12 V186 M80 26 V186 M326 26 V186 M376 12 V186" style="stroke: var(--hash)" stroke-dasharray="4 15"/></g>
+  <ellipse cx="195" cy="92" rx="130" ry="70" opacity=".3" style="fill: var(--accent); filter: blur(24px)"/>
+  <rect x="98" y="166" width="194" height="24" style="fill: var(--desk)"/>
+  <rect x="134" y="36" width="122" height="88" stroke-width="2" style="fill: var(--mon); stroke: var(--accent)"/>
+  <g stroke-width="4"><path d="M144 50 H190 M144 62 H176" style="stroke: var(--prompt)"/><path d="M154 74 H226 M154 86 H204" style="stroke: var(--accent)"/><path d="M144 98 H214 M144 110 H168" style="stroke: var(--hash)"/></g>
+  <rect x="186" y="124" width="18" height="44" style="fill: var(--desk)"/>
+  <path d="M154 190 C156 150 174 134 195 134 C216 134 234 150 236 190Z" style="fill: var(--man)"/>
+  <circle cx="195" cy="120" r="18" style="fill: var(--man)"/>
+  <path d="M177 118 C177 92 213 92 213 118" fill="none" stroke-width="4" style="stroke: var(--accent)"/>
+</svg>
+
+</section>
+
+<section class="section" id="trajectory" aria-labelledby="trajectory-title">
+  <p class="prompt">cat trajectory.md</p>
+  <h2 id="trajectory-title">Trajectory</h2>
+  <ol class="eras">
+    <li class="era era-mobile">
+      <div class="era-head">
+        <span class="name">mobile</span>
+        <span class="years todo">TODO</span>
+      </div>
+      <div class="stack">Obj-C · Swift · Android · React Native</div>
+      <p class="todo">TODO: one line on what was built.</p>
+      <div class="era-foot">
+        <span class="count">0 projects shown</span>
+        
+        <span>-&gt; demo-mobile-1</span>
+        
+        <span class="badge badge-hash">demo data</span>
+      </div>
+    </li>
+    <li class="era era-indie-game">
+      <div class="era-head">
+        <span class="name">indie games</span>
+        <span class="years todo">TODO</span>
+      </div>
+      <div class="stack">Unity · Lua</div>
+      <p class="todo">TODO: one line on what was built.</p>
+      <div class="era-foot">
+        <span class="count">1 projects shown</span>
+        
+        <span>-&gt; <a href="#work-mmo-ui-kit">mmo-ui-kit</a></span>
+        
+        
+      </div>
+    </li>
+    <li class="era era-system">
+      <div class="era-head">
+        <span class="name">systems</span>
+        <span class="years todo">TODO</span>
+      </div>
+      <div class="stack">Node · PHP · Python · MySQL · AWS · GCP</div>
+      <p class="todo">TODO: one line on what was built.</p>
+      <div class="era-foot">
+        <span class="count">3 projects shown</span>
+        
+        <span>-&gt; <a href="#work-atkd-ui">atkd-ui</a></span>
+        
+        
+      </div>
+    </li>
+    <li class="era era-ai">
+      <div class="era-head">
+        <span class="name">AI</span>
+        <span class="years">2026–</span>
+      </div>
+      <div class="stack">TypeScript · Python · agents</div>
+      <p class="todo">TODO: one line on what was built.</p>
+      <div class="era-foot">
+        <span class="count">2 projects shown</span>
+        
+        <span>-&gt; <a href="#work-atkd-os">atkd-os</a></span>
+        
+        
+      </div>
+    </li>
+    
+  </ol>
+</section>
+
+<section class="section" id="work" aria-labelledby="work-title">
+  <p class="prompt">ls work/ --featured</p>
+  <h2 id="work-title">Selected work</h2>
+  <div class="cards">
+    
+    <article class="card era-ai" id="work-atkd-os" aria-labelledby="work-atkd-os-title">
+      <div class="card-head">
+        <h3 id="work-atkd-os-title">atkd-os</h3>
+        <span class="era-label">AI</span>
+      </div>
+      <p>Personal AI lab across a Mac and a GPU box</p>
+      <div class="meta-line">2026– · wip
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">card</span><span class="badge badge-prompt">case study</span>
+      </div>
+    </article>
+    
+    <article class="card era-ai" id="work-signal-desk" aria-labelledby="work-signal-desk-title">
+      <div class="card-head">
+        <h3 id="work-signal-desk-title">signal-desk</h3>
+        <span class="era-label">AI</span>
+      </div>
+      <p>Signal bot for personal finance</p>
+      <div class="meta-line">Python · 2026– · live
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">card</span><span class="badge badge-prompt">case study</span>
+      </div>
+    </article>
+    
+    <article class="card era-system" id="work-atkd-ui" aria-labelledby="work-atkd-ui-title">
+      <div class="card-head">
+        <h3 id="work-atkd-ui-title">atkd-ui</h3>
+        <span class="era-label">systems</span>
+      </div>
+      <p>Design system shared by every repo on the account</p>
+      <div class="meta-line">CSS · 2026– · live
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">card</span><span class="badge badge-prompt">case study</span>
+      </div>
+    </article>
+    
+    <article class="card era-system" id="work-deal-hunters" aria-labelledby="work-deal-hunters-title">
+      <div class="card-head">
+        <h3 id="work-deal-hunters-title">deal-hunters</h3>
+        <span class="era-label">systems</span>
+      </div>
+      <p>A fleet of personal-finance automation bots</p>
+      <div class="meta-line">Python · 2026– · live
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">card</span>
+      </div>
+    </article>
+    
+    <article class="card era-system" id="work-shift-board" aria-labelledby="work-shift-board-title">
+      <div class="card-head">
+        <h3 id="work-shift-board-title">shift-board</h3>
+        <span class="era-label">systems</span>
+      </div>
+      <p>Freelance attendance and shift product for a business client</p>
+      <div class="meta-line">JavaScript · 2026 · shipped
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">card</span>
+      </div>
+    </article>
+    
+    <article class="card era-indie-game" id="work-mmo-ui-kit" aria-labelledby="work-mmo-ui-kit-title">
+      <div class="card-head">
+        <h3 id="work-mmo-ui-kit-title">mmo-ui-kit</h3>
+        <span class="era-label">indie games</span>
+      </div>
+      <p>UI and scripting kit for an MMO game client</p>
+      <div class="meta-line">Lua · 2016–2020 · archived
+      </div>
+      <div class="badges">
+        <span class="badge badge-muted">card</span>
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+<section class="section" id="signals" aria-labelledby="signals-title">
+  <p class="prompt">gh stats --aggregate</p>
+  <div class="section-head">
+    <h2 id="signals-title">Signals</h2>
+    <span class="comment">updated daily by Actions</span>
+  </div>
+  <div class="signals-body">
+    <div class="tiles">
+      <div class="tile"><span class="value">309</span><span class="label">contributions, last 12 months</span></div>
+      <div class="tile"><span class="value">43</span><span class="label">active days, last 12 months</span></div>
+      <div class="tile"><span class="value">312</span><span class="label">contributions, all time</span></div>
+      <div class="tile"><span class="value">6</span><span class="label">projects with live stats</span></div>
+    </div>
+    <div class="langs">
+      <div class="lang-bar" role="img" aria-label="Languages across showcased projects: JavaScript 25.1%, Python 22.6%, TypeScript 20.3%, CSS 9.6%, Lua 8.7%, Other 13.7%">
+        <span style="width: 25.1%"></span><span style="width: 22.6%"></span><span style="width: 20.3%"></span><span style="width: 9.6%"></span><span style="width: 8.7%"></span><span style="width: 13.7%"></span>
+      </div>
+      <ul class="lang-legend" aria-hidden="true">
+        <li>JavaScript <span class="pct">25.1%</span></li><li>Python <span class="pct">22.6%</span></li><li>TypeScript <span class="pct">20.3%</span></li><li>CSS <span class="pct">9.6%</span></li><li>Lua <span class="pct">8.7%</span></li><li>Other <span class="pct">13.7%</span></li>
+      </ul>
+      
+      <figure class="heatmap">
+        <div class="heatmap-grid" role="img" aria-label="309 contributions on 43 days over the last 52 weeks"><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l1"></span><span class="l4"></span><span class="l1"></span><span class="l1"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l0"></span><span class="l1"></span><span class="l2"></span><span class="l1"></span></div>
+        <figcaption>last 52 weeks · public + private contributions, counts only</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="duo">
+  <section class="section" id="stream" aria-labelledby="stream-title">
+    <p class="prompt">git log --all --oneline</p>
+    <h2 id="stream-title">Stream</h2>
+    <ol class="stream">
+      
+      <li class="stream-item stream-long">
+        <span class="stream-type">deep-dive</span>
+        <a class="stream-title" href="/en/blog/github-native-portfolio/">Building a GitHub-native portfolio when most of my work is private</a>
+        <p class="stream-summary">Most of what I build lives in private repos and under NDA. This is how I built a portfolio on GitHub that still shows all four eras of my work without leaking anything that must stay private.</p>
+        <span class="stream-meta"><time datetime="2026-11-12">Nov 12, 2026</time> · AI-assisted</span>
+      </li>
+      
+    </ol>
+    <p><a href="/en/blog/">-&gt; Blog</a></p>
+    
+  </section>
+
+  <div>
+    <section class="section" id="tools" aria-labelledby="tools-title">
+      <p class="prompt">ls tools/ playground/</p>
+      <h2 id="tools-title">Tools &amp; playground</h2>
+      
+      <p class="comment empty">No tools yet. Single-file HTML tools built with AI will be listed here.</p>
+      
+    </section>
+
+    <section class="section" id="lab" aria-labelledby="lab-title">
+      <p class="prompt">lab bench --latest</p>
+      <h2 id="lab-title">Lab</h2>
+      <p class="comment empty">Benchmark in preparation: every new model builds the same small game prototype from one fixed spec.</p>
+      <p><a href="/en/lab/">-&gt; Open the lab</a></p>
+    </section>
+  </div>
+</div>
+
+  </main>
+  <footer class="wrap wide site-footer">
+    <p class="prompt">cat links.txt</p>
+    <nav aria-label="atkd1890">
+      <a href="https://atkd1890.me">atkd1890.me</a>
+      <a href="https://github.com/atkd1890">GitHub</a>
+      <a href="mailto:hi@atkd1890.me">hi@atkd1890.me</a>
+      <a href="/feed.xml">RSS</a>
+      <a href="/en/uses/">/uses</a>
+      <a href="/en/colophon/">/colophon</a>
+    </nav>
+    <p class="meta">
+      Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Code MIT ·
+      Built <time datetime="2026-12-05T05:59:20.651Z">2026-12-05</time>
+      <span data-js hidden>· <button type="button" class="linklike" data-help-open>press ? for shortcuts</button></span>
+      · Data live, 312 contributions
+    </p>
+  </footer>
+  <dialog id="palette" class="dialog palette" aria-label="command palette">
+    <div class="pal-input">
+      <span aria-hidden="true">$</span>
+      <label for="pal-q" class="visually-hidden">Search pages, posts, work and actions</label>
+      <input id="pal-q" type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="go to, search posts, toggle…">
+      <form method="dialog"><button type="submit" class="ctl">esc<span class="visually-hidden"> close</span></button></form>
+    </div>
+    <ul id="pal-list" role="listbox" aria-label="Results" data-no-match="No match." data-search-group="Blog"></ul>
+    <p class="pal-foot">↑↓ move · ↵ open · esc close · ? shortcuts</p>
+  </dialog>
+  <dialog id="shortcuts" class="dialog" aria-labelledby="shortcuts-title">
+    <h2 id="shortcuts-title">Keyboard shortcuts</h2>
+    <dl class="keys">
+      <dt><kbd>⌘K</kbd> / <kbd>Ctrl K</kbd></dt><dd>Command palette</dd>
+      <dt><kbd>/</kbd></dt><dd>Search (palette)</dd>
+      <dt><kbd>g</kbd> <kbd>h</kbd></dt><dd>Home</dd>
+      <dt><kbd>g</kbd> <kbd>w</kbd></dt><dd>Selected work</dd>
+      <dt><kbd>g</kbd> <kbd>s</kbd></dt><dd>Signals</dd>
+      <dt><kbd>g</kbd> <kbd>b</kbd></dt><dd>Blog</dd>
+      <dt><kbd>?</kbd></dt><dd>This list</dd>
+      <dt><kbd>esc</kbd></dt><dd>Close</dd>
+    </dl>
+    <form method="dialog"><button type="submit" class="ctl ctl-wide">close</button></form>
+  </dialog>
+  <script type="application/json" id="palette-items">[{"id":"go-home","group":"Go","label":"Home","href":"/en/","hint":"g h","keywords":"home top start"},{"id":"go-trajectory","group":"Go","label":"Trajectory","href":"/en/#trajectory","hint":"","keywords":"trajectory eras timeline history"},{"id":"go-work","group":"Go","label":"Selected work","href":"/en/#work","hint":"g w","keywords":"work projects codenames"},{"id":"go-signals","group":"Go","label":"Signals","href":"/en/#signals","hint":"g s","keywords":"signals stats heatmap languages contributions"},{"id":"go-stream","group":"Go","label":"Stream","href":"/en/#stream","hint":"","keywords":"stream latest posts"},{"id":"go-blog","group":"Go","label":"Blog","href":"/en/blog/","hint":"g b","keywords":"blog posts til links archive"},{"id":"go-tools","group":"Go","label":"Tools & playground","href":"/en/tools/","hint":"","keywords":"tools playground demos libraries"},{"id":"go-lab","group":"Go","label":"Lab","href":"/en/lab/","hint":"","keywords":"lab benchmark ai experiments os agents"},{"id":"go-uses","group":"Go","label":"Uses: tools in use","href":"/en/uses/","hint":"","keywords":"uses setup stack editor hardware"},{"id":"go-colophon","group":"Go","label":"Colophon: how this site is built","href":"/en/colophon/","hint":"","keywords":"colophon how built stack pipeline adr license"},{"id":"work-atkd-os","group":"Work","label":"atkd-os","href":"/en/#work-atkd-os"},{"id":"work-signal-desk","group":"Work","label":"signal-desk","href":"/en/#work-signal-desk"},{"id":"work-atkd-ui","group":"Work","label":"atkd-ui","href":"/en/#work-atkd-ui"},{"id":"work-deal-hunters","group":"Work","label":"deal-hunters","href":"/en/#work-deal-hunters"},{"id":"work-shift-board","group":"Work","label":"shift-board","href":"/en/#work-shift-board"},{"id":"work-mmo-ui-kit","group":"Work","label":"mmo-ui-kit","href":"/en/#work-mmo-ui-kit"},{"id":"act-theme","group":"Action","label":"Toggle theme","action":"theme","keywords":"theme dark light mode"},{"id":"act-sound","group":"Action","label":"Toggle sound","action":"sound","keywords":"sound audio mute"},{"id":"act-help","group":"Action","label":"Keyboard shortcuts","action":"help","hint":"?","keywords":"keys help shortcuts"},{"id":"out-hub","group":"Link","label":"atkd1890.me","href":"https://atkd1890.me","keywords":"hub personas"},{"id":"out-github","group":"Link","label":"GitHub","href":"https://github.com/atkd1890"},{"id":"out-mail","group":"Link","label":"hi@atkd1890.me","href":"mailto:hi@atkd1890.me","keywords":"email contact"}]</script>
+</body>
+</html>

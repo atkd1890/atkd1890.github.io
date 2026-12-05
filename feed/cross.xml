@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="vi">
+  <title>ATKD Coding · from video</title>
+  <subtitle>Lead engineer. Mobile → indie games → systems → AI.</subtitle>
+  <link href="https://atkd1890.github.io/feed/cross.xml" rel="self"/>
+  <link href="https://atkd1890.github.io/blog/"/>
+  <updated>2026-12-05T05:59:20Z</updated>
+  <id>https://atkd1890.github.io/feed/cross.xml</id>
+  <author><name>ATKD Coding</name></author>
+</feed>

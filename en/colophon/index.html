@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en" data-home="/en/">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wsmnxD6kqdZZ/V2wQ85d92sMux2lvh7NN1y5/Y5SS5c=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Colophon · ATKD Coding</title>
+  <meta name="description" content="How this site is built: stack, pipeline, craft numbers read from the repo, architecture decisions and licenses.">
+  <link rel="canonical" href="https://atkd1890.github.io/en/colophon/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ATKD Coding">
+  <meta property="og:title" content="Colophon · ATKD Coding">
+  <meta property="og:description" content="How this site is built: stack, pipeline, craft numbers read from the repo, architecture decisions and licenses.">
+  <meta property="og:url" content="https://atkd1890.github.io/en/colophon/">
+  <meta property="og:image" content="https://atkd1890.github.io/og/en/colophon.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colophon · ATKD Coding">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="vi" href="https://atkd1890.github.io/colophon/">
+  <link rel="alternate" hreflang="en" href="https://atkd1890.github.io/en/colophon/">
+  <link rel="alternate" hreflang="ja" href="https://atkd1890.github.io/ja/colophon/">
+  <link rel="alternate" hreflang="x-default" href="https://atkd1890.github.io/colophon/">
+  <link rel="alternate" type="application/atom+xml" title="ATKD Coding" href="/feed.xml">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f5f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script type="module" src="/assets/js/craft.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="titlebar">
+    <a class="titlebar-label" href="/en/">~/atkd-coding/colophon — zsh<span class="visually-hidden"> · Home</span></a>
+    <div class="titlebar-right">
+      
+      <nav class="langs" aria-label="Change language">
+        <a href="/colophon/" hreflang="vi" lang="vi"><span aria-hidden="true">VI</span><span class="visually-hidden">Tiếng Việt</span></a><a href="/en/colophon/" hreflang="en" lang="en" aria-current="page"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></a><a href="/ja/colophon/" hreflang="ja" lang="ja"><span aria-hidden="true">JA</span><span class="visually-hidden">日本語</span></a>
+      </nav>
+      <div class="controls" data-js hidden>
+        <button type="button" class="ctl ctl-wide" data-palette-open aria-keyshortcuts="Meta+K Control+K"><kbd>⌘K</kbd><span class="visually-hidden"> command palette</span></button>
+        <button type="button" class="ctl" data-sound-toggle aria-pressed="false" aria-label="Sound">
+          <svg data-sound-off width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l4 6M21 9l-4 6"/></svg>
+          <svg data-sound-on hidden width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+        </button>
+        <button type="button" class="ctl" data-theme-toggle data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" aria-label="Switch to dark theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav class="wrap breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/en/">~<span class="visually-hidden"> Home</span></a></li><li aria-current="page">Colophon</li>
+    </ol>
+  </nav>
+  <main id="main" class="wrap" data-pagefind-body>
+    <section class="section" aria-labelledby="colophon-title">
+  <p class="prompt">cat colophon.md</p>
+  <h1 id="colophon-title">Colophon</h1>
+  <p class="comment">Every number here is read from the repo at build time, not typed by hand.</p>
+</section>
+
+<section class="section" id="proof" aria-labelledby="proof-title">
+  <p class="prompt">npm run check --stats</p>
+  <h2 id="proof-title">Proof of craft</h2>
+  <div class="tiles tiles-3">
+    <div class="tile"><span class="value">88</span><span class="label">unit test declarations</span></div>
+    <div class="tile"><span class="value">46</span><span class="label">e2e declarations, run at 375px and 1280px</span></div>
+    <div class="tile"><span class="value">6</span><span class="label">GitHub Actions workflows</span></div>
+    <div class="tile"><span class="value">12</span><span class="label">architecture decisions (ADRs)</span></div>
+    <div class="tile"><span class="value">4.7 KB</span><span class="label">home page JS, gzipped</span></div>
+    <div class="tile"><span class="value">6.2 KB</span><span class="label">CSS, gzipped</span></div>
+    
+    <div class="tile"><span class="value">92</span><span class="label">lowest Lighthouse score, 4 categories × 6 pages</span></div>
+    <div class="tile"><span class="value">6 s</span><span class="label">seconds to build, GitHub data included</span></div>
+    
+  </div>
+  <p class="comment">Test numbers count declarations in the source; one declared in a loop runs several times. Sizes are the files visitors actually download.</p>
+  <p class="comment">Lighthouse and build time come from the deploy of 2026-12-05.</p>
+</section>
+
+<section class="section" id="stack" aria-labelledby="stack-title">
+  <p class="prompt">cat package.json .nvmrc</p>
+  <h2 id="stack-title">Stack</h2>
+  <ul class="kv">
+    <li><span>Node</span><span>22.23.4</span></li>
+    <li><span>Eleventy</span><span>3.1.8</span></li><li><span>Playwright</span><span>1.65.1</span></li><li><span>axe-core</span><span>4.14.1</span></li><li><span>Pagefind</span><span>1.6.0</span></li><li><span>Mermaid</span><span>12.4.1</span></li><li><span>TypeScript</span><span>7.0.2</span></li><li><span>Prettier</span><span>3.10.1</span></li>
+  </ul>
+</section>
+
+<section class="section" id="pipeline" aria-labelledby="pipeline-title">
+  <p class="prompt">ls .github/workflows/</p>
+  <h2 id="pipeline-title">Pipeline</h2>
+  <figure class="diagram" tabindex="0"><svg id="deb3df3259c" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 100%" viewBox="4 4 1572.84375 436.648681640625" aria-roledescription="flowchart-v2" role="img" aria-label="The repo is the CMS, the GitHub API is the data source, Actions checks and builds, Pages serves the site."><style>#deb3df3259c{font-family:JetBrains Mono,ui-monospace,monospace;font-size:14px;fill:var(--fg);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#deb3df3259c .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#deb3df3259c .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#deb3df3259c .error-icon{fill:var(--bg);}#deb3df3259c .error-text{fill:var(--muted);stroke:var(--muted);}#deb3df3259c .edge-thickness-normal{stroke-width:1px;}#deb3df3259c .edge-thickness-thick{stroke-width:3.5px;}#deb3df3259c .edge-pattern-solid{stroke-dasharray:0;}#deb3df3259c .edge-thickness-invisible{stroke-width:0;fill:none;}#deb3df3259c .edge-pattern-dashed{stroke-dasharray:3;}#deb3df3259c .edge-pattern-dotted{stroke-dasharray:2;}#deb3df3259c .marker{fill:var(--muted);stroke:var(--muted);}#deb3df3259c .marker.cross{stroke:var(--muted);}#deb3df3259c svg{font-family:JetBrains Mono,ui-monospace,monospace;font-size:14px;}#deb3df3259c p{margin:0;}#deb3df3259c .label{font-family:JetBrains Mono,ui-monospace,monospace;color:var(--fg);}#deb3df3259c .cluster-label text{fill:var(--prompt);}#deb3df3259c .cluster-label span{color:var(--prompt);}#deb3df3259c .cluster-label span p{background-color:transparent;}#deb3df3259c .label text,#deb3df3259c span{fill:var(--fg);color:var(--fg);}#deb3df3259c .node rect,#deb3df3259c .node circle,#deb3df3259c .node ellipse,#deb3df3259c .node polygon,#deb3df3259c .node path{fill:var(--panel);stroke:var(--accent);stroke-width:1px;}#deb3df3259c .rough-node .label text,#deb3df3259c .node .label text,#deb3df3259c .image-shape .label,#deb3df3259c .icon-shape .label{text-anchor:middle;}#deb3df3259c .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#deb3df3259c .rough-node .label,#deb3df3259c .node .label,#deb3df3259c .image-shape .label,#deb3df3259c .icon-shape .label{text-align:center;}#deb3df3259c .node.clickable{cursor:pointer;}#deb3df3259c .root .anchor path{fill:var(--muted)!important;stroke-width:0;stroke:var(--muted);}#deb3df3259c .arrowheadPath{fill:var(--muted);}#deb3df3259c .edgePaths .path{stroke:var(--muted);stroke-width:1px;}#deb3df3259c .flowchart-link{stroke:var(--muted);fill:none;}#deb3df3259c .edgeLabel{background-color:var(--bg);text-align:center;}#deb3df3259c .edgeLabel p{background-color:var(--bg);}#deb3df3259c .edgeLabel rect{opacity:0.5;background-color:var(--bg);fill:var(--bg);}#deb3df3259c .labelBkg{background-color:rgba(2, 2, 2, 0.5);}#deb3df3259c .cluster rect{fill:var(--bg);stroke:var(--line);stroke-width:1px;}#deb3df3259c .cluster text{fill:var(--prompt);}#deb3df3259c .cluster span{color:var(--prompt);}#deb3df3259c .node .collapsed-indicator{fill:var(--line);stroke:none;opacity:0.6;}#deb3df3259c .node .collapsed-separator{stroke:var(--line);stroke-width:0.75px;}#deb3df3259c div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:JetBrains Mono,ui-monospace,monospace;font-size:12px;background:var(--bg);border:1px solid hsl(0, 0%, 0%);border-radius:2px;pointer-events:none;z-index:100;}#deb3df3259c .flowchartTitleText{text-anchor:middle;font-size:18px;fill:var(--fg);}#deb3df3259c rect.text{fill:none;stroke-width:0;}#deb3df3259c .icon-shape,#deb3df3259c .image-shape{background-color:var(--bg);text-align:center;}#deb3df3259c .icon-shape p,#deb3df3259c .image-shape p{background-color:var(--bg);padding:2px;}#deb3df3259c .icon-shape .label rect,#deb3df3259c .image-shape .label rect{opacity:0.5;background-color:var(--bg);fill:var(--bg);}#deb3df3259c .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#deb3df3259c .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#deb3df3259c .node .neo-node{stroke:var(--accent);}#deb3df3259c [data-look="neo"].node rect,#deb3df3259c [data-look="neo"].cluster rect,#deb3df3259c [data-look="neo"].node polygon{stroke:var(--accent);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#deb3df3259c [data-look="neo"].swimlane.cluster rect{filter:none;}#deb3df3259c [data-look="neo"].node path{stroke:var(--accent);stroke-width:1px;}#deb3df3259c [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#deb3df3259c [data-look="neo"].node .neo-line path{stroke:var(--accent);filter:none;}#deb3df3259c [data-look="neo"].node circle{stroke:var(--accent);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#deb3df3259c [data-look="neo"].node circle .state-start{fill:var(--fg);}#deb3df3259c [data-look="neo"].icon-shape .icon{fill:var(--accent);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#deb3df3259c [data-look="neo"].icon-shape .icon-neo path{stroke:var(--accent);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#deb3df3259c :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}</style><g><marker id="deb3df3259c_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="deb3df3259c_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="deb3df3259c_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="deb3df3259c_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="deb3df3259c_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="deb3df3259c_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="deb3df3259c_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="deb3df3259c_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="deb3df3259c_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="deb3df3259c_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="deb3df3259c_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="deb3df3259c_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"><g class="cluster" id="deb3df3259c-gh" data-look="neo"><rect style="" x="346.828125" y="12" width="1222.015625" height="420.64869689941406"></rect><g class="cluster-label" transform="translate(932.625, 12)"><foreignObject width="50.421875" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5;"><span class="nodeLabel"><p>GitHub</p></span></div></foreignObject></g></g></g><g class="edges edgePaths"><path d="M522.828125,312.64869689941406L542.828125,312.64869689941406" id="deb3df3259c-L_issue_pr_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 16 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_issue_pr_0" data-points="W3sieCI6NTIyLjgyODEyNSwieSI6MzEyLjY0ODY5Njg5OTQxNDA2fSx7IngiOjU0Ni44MjgxMjUsInkiOjMxMi42NDg2OTY4OTk0MTQwNn1d" data-look="neo" marker-end="url(#deb3df3259c_flowchart-v2-pointEnd-margin)"></path><path d="M698.828125,312.64869689941406L718.828125,312.64869689941406" id="deb3df3259c-L_pr_ci_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 16 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_pr_ci_0" data-points="W3sieCI6Njk4LjgyODEyNSwieSI6MzEyLjY0ODY5Njg5OTQxNDA2fSx7IngiOjcyMi44MjgxMjUsInkiOjMxMi42NDg2OTY4OTk0MTQwNn1d" data-look="neo" marker-end="url(#deb3df3259c_flowchart-v2-pointEnd-margin)"></path><path d="M914.828125,312.64869689941406L1000.84375,312.64869689941406" id="deb3df3259c-L_ci_merge_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 82.015625 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_ci_merge_0" data-points="W3sieCI6OTE0LjgyODEyNSwieSI6MzEyLjY0ODY5Njg5OTQxNDA2fSx7IngiOjEwMDQuODQzNzUsInkiOjMxMi42NDg2OTY4OTk0MTQwNn1d" data-look="neo" marker-end="url(#deb3df3259c_flowchart-v2-pointEnd-margin)"></path><path d="M1156.84375,312.64869689941406L1179.7726821881345,312.64869689941406Q1186.84375,312.64869689941406 1186.84375,305.5776290875486L1186.84375,236.41976471127953Q1186.84375,229.34869689941405 1193.9148178118655,229.34869689941405L1212.84375,229.34869689941405" id="deb3df3259c-L_merge_build_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 129.97174072265625 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_merge_build_0" data-points="W3sieCI6MTE1Ni44NDM3NSwieSI6MzEyLjY0ODY5Njg5OTQxNDA2fSx7IngiOjExODYuODQzNzUsInkiOjMxMi42NDg2OTY4OTk0MTQwNn0seyJ4IjoxMTg2Ljg0Mzc1LCJ5IjoyMjkuMzQ4Njk2ODk5NDE0MDV9LHsieCI6MTIxNi44NDM3NSwieSI6MjI5LjM0ODY5Njg5OTQxNDA1fV0=" data-look="neo" marker-end="url(#deb3df3259c_flowchart-v2-pointEnd-margin)"></path><path d="M1156.84375,217.64869689941406L1212.84375,217.64869689941406" id="deb3df3259c-L_cron_build_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 52 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_cron_build_0" data-points="W3sieCI6MTE1Ni44NDM3NSwieSI6MjE3LjY0ODY5Njg5OTQxNDA2fSx7IngiOjEyMTYuODQzNzUsInkiOjIxNy42NDg2OTY4OTk0MTQwNn1d" data-look="neo" marker-end="url(#deb3df3259c_flowchart-v2-pointEnd-margin)"></path><path d="M1152.84375,102.57434844970703L1179.7726821881345,102.57434844970703Q1186.84375,102.57434844970703 1186.84375,109.6454162615725L1186.84375,198.8776290875486Q1186.84375,205.94869689941407 1193.9148178118655,205.94869689941407L1212.84375,205.94869689941407" id="deb3df3259c-L_api_build_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 154.04605102539062 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_api_build_0" data-points="W3sieCI6MTE1Mi44NDM3NSwieSI6MTAyLjU3NDM0ODQ0OTcwNzAzfSx7IngiOjExODYuODQzNzUsInkiOjEwMi41NzQzNDg0NDk3MDcwM30seyJ4IjoxMTg2Ljg0Mzc1LCJ5IjoyMDUuOTQ4Njk2ODk5NDE0MDd9LHsieCI6MTIxNi44NDM3NSwieSI6MjA1Ljk0ODY5Njg5OTQxNDA3fV0=" data-look="neo" marker-end="url(#deb3df3259c_flowchart-v2-pointEnd-margin)"></path><path d="M1368.84375,217.64869689941406L1388.84375,217.64869689941406" id="deb3df3259c-L_build_pages_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 16 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_build_pages_0" data-points="W3sieCI6MTM2OC44NDM3NSwieSI6MjE3LjY0ODY5Njg5OTQxNDA2fSx7IngiOjEzOTIuODQzNzUsInkiOjIxNy42NDg2OTY4OTk0MTQwNn1d" data-look="neo" marker-end="url(#deb3df3259c_flowchart-v2-pointEnd-margin)"></path><path d="M156,102.57434844970703L336.828125,102.57434844970703L1004.84375,102.57434844970703" id="deb3df3259c-L_priv_api_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_priv_api_0" data-points="W3sieCI6MTU2LCJ5IjoxMDIuNTc0MzQ4NDQ5NzA3MDN9LHsieCI6MzM2LjgyODEyNSwieSI6MTAyLjU3NDM0ODQ0OTcwNzAzfSx7IngiOjEwMDguODQzNzUsInkiOjEwMi41NzQzNDg0NDk3MDcwM31d" data-look="neo" marker-end="url(#deb3df3259c_flowchart-v2-pointEnd-margin)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(959.8359375, 312.14869689941406)"><g class="label" data-id="L_ci_merge_0" transform="translate(-21.0078125, -10.5)"><foreignObject width="42.015625" height="21"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel"><p>green</p></span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(246.4140625, 102.07434844970703)"><g class="label" data-id="L_priv_api_0" transform="translate(-50.4140625, -10.5)"><foreignObject width="100.828125" height="21"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel"><p>numbers only</p></span></div></foreignObject></g></g></g><g class="nodes"><g class="node default" id="deb3df3259c-flowchart-issue-0" data-look="neo" transform="translate(446.828125, 312.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Issue: idea</p></span></div></foreignObject></g></g><g class="node default" id="deb3df3259c-flowchart-pr-1" data-look="neo" transform="translate(622.828125, 312.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>PR: draft</p></span></div></foreignObject></g></g><g class="node default" id="deb3df3259c-flowchart-ci-3" data-look="neo" transform="translate(818.828125, 312.64869689941406)"><polygon points="96,0 192,-96 96,-192 0,-96" class="label-container" transform="translate(-95.5, 96)"></polygon><g class="label" style="" transform="translate(-60, -21)"><rect></rect><foreignObject width="120" height="42"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Actions: checks</p></span></div></foreignObject></g></g><g class="node default" id="deb3df3259c-flowchart-merge-5" data-look="neo" transform="translate(1080.84375, 312.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Merge</p></span></div></foreignObject></g></g><g class="node default" id="deb3df3259c-flowchart-build-7" data-look="neo" transform="translate(1292.84375, 217.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Actions: build</p></span></div></foreignObject></g></g><g class="node default" id="deb3df3259c-flowchart-cron-8" data-look="neo" transform="translate(1080.84375, 217.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Daily cron</p></span></div></foreignObject></g></g><g class="node default" id="deb3df3259c-flowchart-api-10" data-look="neo" transform="translate(1080.84375, 102.57434844970703)"><path d="M0,13.382899628252789 a72,13.382899628252789 0,0,0 144,0 a72,13.382899628252789 0,0,0 -144,0 l0,58.38289962825279 a72,13.382899628252789 0,0,0 144,0 l0,-58.38289962825279" class="basic label-container outer-path" style="" transform="translate(-72, -42.57434944237918)"></path><g class="label" style="" transform="translate(-60, -0.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>GraphQL API</p></span></div></foreignObject></g></g><g class="node default" id="deb3df3259c-flowchart-pages-13" data-look="neo" transform="translate(1468.84375, 217.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Pages</p></span></div></foreignObject></g></g><g class="node default" id="deb3df3259c-flowchart-priv-14" data-look="neo" transform="translate(84, 102.57434844970703)"><path d="M0,13.382899628252789 a72,13.382899628252789 0,0,0 144,0 a72,13.382899628252789 0,0,0 -144,0 l0,58.38289962825279 a72,13.382899628252789 0,0,0 144,0 l0,-58.38289962825279" class="basic label-container outer-path" style="" transform="translate(-72, -42.57434944237918)"></path><g class="label" style="" transform="translate(-60, -0.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Private repos</p></span></div></foreignObject></g></g></g></g></g><defs><filter id="deb3df3259c-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="var(--fg)"></feDropShadow></filter></defs><defs><filter id="deb3df3259c-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="var(--fg)"></feDropShadow></filter></defs></svg><figcaption>The repo is the CMS, the GitHub API is the data source, Actions checks and builds, Pages serves the site.</figcaption></figure>
+  <div class="prose"><table tabindex="0" aria-labelledby="pipeline-title">
+      <thead><tr><th scope="col">Name</th><th scope="col">Runs on</th><th scope="col">Jobs</th></tr></thead>
+      <tbody>
+        
+        <tr>
+          <td>Dependabot auto-merge <code>dependabot-auto-merge.yml</code></td>
+          <td>pull_request</td>
+          <td>auto-merge</td>
+        </tr>
+        
+        <tr>
+          <td>Deploy <code>deploy.yml</code></td>
+          <td>push, schedule, workflow_dispatch <code>17 21 * * *</code></td>
+          <td>build, token-expiry</td>
+        </tr>
+        
+        <tr>
+          <td>Secret scan <code>gitleaks.yml</code></td>
+          <td>push, pull_request</td>
+          <td>gitleaks</td>
+        </tr>
+        
+        <tr>
+          <td>Monitor <code>monitor.yml</code></td>
+          <td>schedule, workflow_dispatch <code>23 */6 * * *</code> <code>41 0 * * 1</code></td>
+          <td>uptime, links</td>
+        </tr>
+        
+        <tr>
+          <td>PR check <code>pr.yml</code></td>
+          <td>pull_request</td>
+          <td>check</td>
+        </tr>
+        
+        <tr>
+          <td>Snapshot <code>snapshot.yml</code></td>
+          <td>push, workflow_dispatch</td>
+          <td>snapshot</td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section" id="decisions" aria-labelledby="decisions-title">
+  <p class="prompt">ls docs/adr/</p>
+  <h2 id="decisions-title">Architecture decisions</h2>
+  <ol class="links" lang="vi">
+    <li>0001. Site GitHub-native trên Eleventy</li><li>0002. Tên repo private nằm trong secret, không nằm trong `showcase.yml`</li><li>0003. Leak guard là bước build bắt buộc</li><li>0004. `SHOWCASE_TOKEN` cho mọi repo nhưng chỉ có quyền Metadata</li><li>0005. Mức riêng tư: kín đáo, không ẩn danh tuyệt đối</li><li>0006. Ba ngôn ngữ VI, EN, JA; mặc định tiếng Việt</li><li>0007. Repo ngoài GitHub: import repo cá nhân, giữ nguyên repo khách hàng và đọc qua API</li><li>0008. Tìm kiếm, OG image và CSP sinh lúc build, không có dịch vụ chạy</li><li>0009. Snapshot theo năm nằm ở nhánh `snapshots`, Deploy ghép vào mỗi lần build</li><li>0010. Dependabot: gộp theo tuần, tự merge bản patch và minor trừ gói đổi giao diện</li><li>0012. Mã nguồn ở repo private trong org, site phát hành từ repo public của user</li><li>0013. Repo nguồn private nên commit không bắt email noreply</li>
+  </ol>
+</section>
+
+<section class="section" id="changelog" aria-labelledby="changelog-title">
+  <p class="prompt">head CHANGELOG.md</p>
+  <h2 id="changelog-title">Recent changes</h2>
+  <ul class="links" lang="vi">
+    <li><time datetime="2026-12-05">2026-12-05</time> · Bài leak guard</li><li><time datetime="2026-12-04">2026-12-04</time> · Mã nguồn chuyển sang private</li><li><time datetime="2026-11-15">2026-11-15</time> · Sơ đồ ATKD OS</li><li><time datetime="2026-11-14">2026-11-14</time> · Sơ đồ ATKD OS</li><li><time datetime="2026-11-13">2026-11-13</time> · Case study, colophon và bản lưu theo năm</li>
+  </ul>
+</section>
+
+<section class="section" id="license" aria-labelledby="license-title">
+  <p class="prompt">cat LICENSE LICENSE-CONTENT</p>
+  <h2 id="license-title">License</h2>
+  <p>Content under CC BY 4.0, code under MIT. JetBrains Mono under SIL OFL 1.1, self-hosted.</p>
+  <h2 id="security-title">Security</h2>
+  <p>The Content-Security-Policy allows only the site’s own scripts; report issues as described in security.txt.<a href="//atkd1890.github.io/.well-known/security.txt">/.well-known/security.txt</a></p>
+</section>
+
+  </main>
+  <footer class="wrap site-footer">
+    <p class="prompt">cat links.txt</p>
+    <nav aria-label="atkd1890">
+      <a href="https://atkd1890.me">atkd1890.me</a>
+      <a href="https://github.com/atkd1890">GitHub</a>
+      <a href="mailto:hi@atkd1890.me">hi@atkd1890.me</a>
+      <a href="/feed.xml">RSS</a>
+      <a href="/en/uses/">/uses</a>
+      <a href="/en/colophon/">/colophon</a>
+    </nav>
+    <p class="meta">
+      Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Code MIT ·
+      Built <time datetime="2026-12-05T05:59:20.651Z">2026-12-05</time>
+      <span data-js hidden>· <button type="button" class="linklike" data-help-open>press ? for shortcuts</button></span>
+      · Data live, 312 contributions
+    </p>
+  </footer>
+  <dialog id="palette" class="dialog palette" aria-label="command palette">
+    <div class="pal-input">
+      <span aria-hidden="true">$</span>
+      <label for="pal-q" class="visually-hidden">Search pages, posts, work and actions</label>
+      <input id="pal-q" type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="go to, search posts, toggle…">
+      <form method="dialog"><button type="submit" class="ctl">esc<span class="visually-hidden"> close</span></button></form>
+    </div>
+    <ul id="pal-list" role="listbox" aria-label="Results" data-no-match="No match." data-search-group="Blog"></ul>
+    <p class="pal-foot">↑↓ move · ↵ open · esc close · ? shortcuts</p>
+  </dialog>
+  <dialog id="shortcuts" class="dialog" aria-labelledby="shortcuts-title">
+    <h2 id="shortcuts-title">Keyboard shortcuts</h2>
+    <dl class="keys">
+      <dt><kbd>⌘K</kbd> / <kbd>Ctrl K</kbd></dt><dd>Command palette</dd>
+      <dt><kbd>/</kbd></dt><dd>Search (palette)</dd>
+      <dt><kbd>g</kbd> <kbd>h</kbd></dt><dd>Home</dd>
+      <dt><kbd>g</kbd> <kbd>w</kbd></dt><dd>Selected work</dd>
+      <dt><kbd>g</kbd> <kbd>s</kbd></dt><dd>Signals</dd>
+      <dt><kbd>g</kbd> <kbd>b</kbd></dt><dd>Blog</dd>
+      <dt><kbd>?</kbd></dt><dd>This list</dd>
+      <dt><kbd>esc</kbd></dt><dd>Close</dd>
+    </dl>
+    <form method="dialog"><button type="submit" class="ctl ctl-wide">close</button></form>
+  </dialog>
+  <script type="application/json" id="palette-items">[{"id":"go-home","group":"Go","label":"Home","href":"/en/","hint":"g h","keywords":"home top start"},{"id":"go-trajectory","group":"Go","label":"Trajectory","href":"/en/#trajectory","hint":"","keywords":"trajectory eras timeline history"},{"id":"go-work","group":"Go","label":"Selected work","href":"/en/#work","hint":"g w","keywords":"work projects codenames"},{"id":"go-signals","group":"Go","label":"Signals","href":"/en/#signals","hint":"g s","keywords":"signals stats heatmap languages contributions"},{"id":"go-stream","group":"Go","label":"Stream","href":"/en/#stream","hint":"","keywords":"stream latest posts"},{"id":"go-blog","group":"Go","label":"Blog","href":"/en/blog/","hint":"g b","keywords":"blog posts til links archive"},{"id":"go-tools","group":"Go","label":"Tools & playground","href":"/en/tools/","hint":"","keywords":"tools playground demos libraries"},{"id":"go-lab","group":"Go","label":"Lab","href":"/en/lab/","hint":"","keywords":"lab benchmark ai experiments os agents"},{"id":"go-uses","group":"Go","label":"Uses: tools in use","href":"/en/uses/","hint":"","keywords":"uses setup stack editor hardware"},{"id":"go-colophon","group":"Go","label":"Colophon: how this site is built","href":"/en/colophon/","hint":"","keywords":"colophon how built stack pipeline adr license"},{"id":"work-atkd-os","group":"Work","label":"atkd-os","href":"/en/#work-atkd-os"},{"id":"work-signal-desk","group":"Work","label":"signal-desk","href":"/en/#work-signal-desk"},{"id":"work-atkd-ui","group":"Work","label":"atkd-ui","href":"/en/#work-atkd-ui"},{"id":"work-deal-hunters","group":"Work","label":"deal-hunters","href":"/en/#work-deal-hunters"},{"id":"work-shift-board","group":"Work","label":"shift-board","href":"/en/#work-shift-board"},{"id":"work-mmo-ui-kit","group":"Work","label":"mmo-ui-kit","href":"/en/#work-mmo-ui-kit"},{"id":"act-theme","group":"Action","label":"Toggle theme","action":"theme","keywords":"theme dark light mode"},{"id":"act-sound","group":"Action","label":"Toggle sound","action":"sound","keywords":"sound audio mute"},{"id":"act-help","group":"Action","label":"Keyboard shortcuts","action":"help","hint":"?","keywords":"keys help shortcuts"},{"id":"out-hub","group":"Link","label":"atkd1890.me","href":"https://atkd1890.me","keywords":"hub personas"},{"id":"out-github","group":"Link","label":"GitHub","href":"https://github.com/atkd1890"},{"id":"out-mail","group":"Link","label":"hi@atkd1890.me","href":"mailto:hi@atkd1890.me","keywords":"email contact"}]</script>
+</body>
+</html>

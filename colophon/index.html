@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="vi" data-home="/">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wsmnxD6kqdZZ/V2wQ85d92sMux2lvh7NN1y5/Y5SS5c=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Colophon · ATKD Coding</title>
+  <meta name="description" content="Site này được dựng thế nào: stack, pipeline, số liệu craft tự cập nhật từ repo, quyết định kiến trúc và license.">
+  <link rel="canonical" href="https://atkd1890.github.io/colophon/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ATKD Coding">
+  <meta property="og:title" content="Colophon · ATKD Coding">
+  <meta property="og:description" content="Site này được dựng thế nào: stack, pipeline, số liệu craft tự cập nhật từ repo, quyết định kiến trúc và license.">
+  <meta property="og:url" content="https://atkd1890.github.io/colophon/">
+  <meta property="og:image" content="https://atkd1890.github.io/og/colophon.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colophon · ATKD Coding">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="vi" href="https://atkd1890.github.io/colophon/">
+  <link rel="alternate" hreflang="en" href="https://atkd1890.github.io/en/colophon/">
+  <link rel="alternate" hreflang="ja" href="https://atkd1890.github.io/ja/colophon/">
+  <link rel="alternate" hreflang="x-default" href="https://atkd1890.github.io/colophon/">
+  <link rel="alternate" type="application/atom+xml" title="ATKD Coding" href="/feed.xml">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f5f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script type="module" src="/assets/js/craft.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Bỏ qua tới nội dung</a>
+  <header class="titlebar">
+    <a class="titlebar-label" href="/">~/atkd-coding/colophon — zsh<span class="visually-hidden"> · Trang chủ</span></a>
+    <div class="titlebar-right">
+      
+      <nav class="langs" aria-label="Đổi ngôn ngữ">
+        <a href="/colophon/" hreflang="vi" lang="vi" aria-current="page"><span aria-hidden="true">VI</span><span class="visually-hidden">Tiếng Việt</span></a><a href="/en/colophon/" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></a><a href="/ja/colophon/" hreflang="ja" lang="ja"><span aria-hidden="true">JA</span><span class="visually-hidden">日本語</span></a>
+      </nav>
+      <div class="controls" data-js hidden>
+        <button type="button" class="ctl ctl-wide" data-palette-open aria-keyshortcuts="Meta+K Control+K"><kbd>⌘K</kbd><span class="visually-hidden"> bảng lệnh</span></button>
+        <button type="button" class="ctl" data-sound-toggle aria-pressed="false" aria-label="Âm thanh">
+          <svg data-sound-off width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l4 6M21 9l-4 6"/></svg>
+          <svg data-sound-on hidden width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+        </button>
+        <button type="button" class="ctl" data-theme-toggle data-label-light="Chuyển sang giao diện sáng" data-label-dark="Chuyển sang giao diện tối" aria-label="Chuyển sang giao diện tối">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav class="wrap breadcrumb" aria-label="Đường dẫn">
+    <ol>
+      <li><a href="/">~<span class="visually-hidden"> Trang chủ</span></a></li><li aria-current="page">Colophon</li>
+    </ol>
+  </nav>
+  <main id="main" class="wrap" data-pagefind-body>
+    <section class="section" aria-labelledby="colophon-title">
+  <p class="prompt">cat colophon.md</p>
+  <h1 id="colophon-title">Colophon</h1>
+  <p class="comment">Mọi con số ở đây được đọc từ chính repo lúc build, không gõ tay.</p>
+</section>
+
+<section class="section" id="proof" aria-labelledby="proof-title">
+  <p class="prompt">npm run check --stats</p>
+  <h2 id="proof-title">Proof of craft</h2>
+  <div class="tiles tiles-3">
+    <div class="tile"><span class="value">88</span><span class="label">khai báo unit test</span></div>
+    <div class="tile"><span class="value">46</span><span class="label">khai báo e2e, chạy ở 375px và 1280px</span></div>
+    <div class="tile"><span class="value">6</span><span class="label">workflow GitHub Actions</span></div>
+    <div class="tile"><span class="value">12</span><span class="label">quyết định kiến trúc (ADR)</span></div>
+    <div class="tile"><span class="value">4.7 KB</span><span class="label">JS trang chủ, gzip</span></div>
+    <div class="tile"><span class="value">6.2 KB</span><span class="label">CSS, gzip</span></div>
+    
+    <div class="tile"><span class="value">92</span><span class="label">điểm Lighthouse thấp nhất, 4 hạng mục × 6 trang</span></div>
+    <div class="tile"><span class="value">6 s</span><span class="label">giây build, gồm dữ liệu GitHub</span></div>
+    
+  </div>
+  <p class="comment">Số test là số khai báo trong mã nguồn; một khai báo trong vòng lặp chạy nhiều lần. Dung lượng là file thật người xem tải về.</p>
+  <p class="comment">Lighthouse và thời gian build lấy từ lần deploy 2026-12-05.</p>
+</section>
+
+<section class="section" id="stack" aria-labelledby="stack-title">
+  <p class="prompt">cat package.json .nvmrc</p>
+  <h2 id="stack-title">Stack</h2>
+  <ul class="kv">
+    <li><span>Node</span><span>22.23.4</span></li>
+    <li><span>Eleventy</span><span>3.1.8</span></li><li><span>Playwright</span><span>1.65.1</span></li><li><span>axe-core</span><span>4.14.1</span></li><li><span>Pagefind</span><span>1.6.0</span></li><li><span>Mermaid</span><span>12.4.1</span></li><li><span>TypeScript</span><span>7.0.2</span></li><li><span>Prettier</span><span>3.10.1</span></li>
+  </ul>
+</section>
+
+<section class="section" id="pipeline" aria-labelledby="pipeline-title">
+  <p class="prompt">ls .github/workflows/</p>
+  <h2 id="pipeline-title">Pipeline</h2>
+  <figure class="diagram" tabindex="0"><svg id="d77db42cd3b" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 100%" viewBox="4 4 1547.625 436.648681640625" aria-roledescription="flowchart-v2" role="img" aria-label="Repo là CMS, GitHub API là nguồn số liệu, Actions kiểm tra và build, Pages phục vụ site."><style>#d77db42cd3b{font-family:JetBrains Mono,ui-monospace,monospace;font-size:14px;fill:var(--fg);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#d77db42cd3b .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#d77db42cd3b .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#d77db42cd3b .error-icon{fill:var(--bg);}#d77db42cd3b .error-text{fill:var(--muted);stroke:var(--muted);}#d77db42cd3b .edge-thickness-normal{stroke-width:1px;}#d77db42cd3b .edge-thickness-thick{stroke-width:3.5px;}#d77db42cd3b .edge-pattern-solid{stroke-dasharray:0;}#d77db42cd3b .edge-thickness-invisible{stroke-width:0;fill:none;}#d77db42cd3b .edge-pattern-dashed{stroke-dasharray:3;}#d77db42cd3b .edge-pattern-dotted{stroke-dasharray:2;}#d77db42cd3b .marker{fill:var(--muted);stroke:var(--muted);}#d77db42cd3b .marker.cross{stroke:var(--muted);}#d77db42cd3b svg{font-family:JetBrains Mono,ui-monospace,monospace;font-size:14px;}#d77db42cd3b p{margin:0;}#d77db42cd3b .label{font-family:JetBrains Mono,ui-monospace,monospace;color:var(--fg);}#d77db42cd3b .cluster-label text{fill:var(--prompt);}#d77db42cd3b .cluster-label span{color:var(--prompt);}#d77db42cd3b .cluster-label span p{background-color:transparent;}#d77db42cd3b .label text,#d77db42cd3b span{fill:var(--fg);color:var(--fg);}#d77db42cd3b .node rect,#d77db42cd3b .node circle,#d77db42cd3b .node ellipse,#d77db42cd3b .node polygon,#d77db42cd3b .node path{fill:var(--panel);stroke:var(--accent);stroke-width:1px;}#d77db42cd3b .rough-node .label text,#d77db42cd3b .node .label text,#d77db42cd3b .image-shape .label,#d77db42cd3b .icon-shape .label{text-anchor:middle;}#d77db42cd3b .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#d77db42cd3b .rough-node .label,#d77db42cd3b .node .label,#d77db42cd3b .image-shape .label,#d77db42cd3b .icon-shape .label{text-align:center;}#d77db42cd3b .node.clickable{cursor:pointer;}#d77db42cd3b .root .anchor path{fill:var(--muted)!important;stroke-width:0;stroke:var(--muted);}#d77db42cd3b .arrowheadPath{fill:var(--muted);}#d77db42cd3b .edgePaths .path{stroke:var(--muted);stroke-width:1px;}#d77db42cd3b .flowchart-link{stroke:var(--muted);fill:none;}#d77db42cd3b .edgeLabel{background-color:var(--bg);text-align:center;}#d77db42cd3b .edgeLabel p{background-color:var(--bg);}#d77db42cd3b .edgeLabel rect{opacity:0.5;background-color:var(--bg);fill:var(--bg);}#d77db42cd3b .labelBkg{background-color:rgba(2, 2, 2, 0.5);}#d77db42cd3b .cluster rect{fill:var(--bg);stroke:var(--line);stroke-width:1px;}#d77db42cd3b .cluster text{fill:var(--prompt);}#d77db42cd3b .cluster span{color:var(--prompt);}#d77db42cd3b .node .collapsed-indicator{fill:var(--line);stroke:none;opacity:0.6;}#d77db42cd3b .node .collapsed-separator{stroke:var(--line);stroke-width:0.75px;}#d77db42cd3b div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:JetBrains Mono,ui-monospace,monospace;font-size:12px;background:var(--bg);border:1px solid hsl(0, 0%, 0%);border-radius:2px;pointer-events:none;z-index:100;}#d77db42cd3b .flowchartTitleText{text-anchor:middle;font-size:18px;fill:var(--fg);}#d77db42cd3b rect.text{fill:none;stroke-width:0;}#d77db42cd3b .icon-shape,#d77db42cd3b .image-shape{background-color:var(--bg);text-align:center;}#d77db42cd3b .icon-shape p,#d77db42cd3b .image-shape p{background-color:var(--bg);padding:2px;}#d77db42cd3b .icon-shape .label rect,#d77db42cd3b .image-shape .label rect{opacity:0.5;background-color:var(--bg);fill:var(--bg);}#d77db42cd3b .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#d77db42cd3b .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#d77db42cd3b .node .neo-node{stroke:var(--accent);}#d77db42cd3b [data-look="neo"].node rect,#d77db42cd3b [data-look="neo"].cluster rect,#d77db42cd3b [data-look="neo"].node polygon{stroke:var(--accent);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#d77db42cd3b [data-look="neo"].swimlane.cluster rect{filter:none;}#d77db42cd3b [data-look="neo"].node path{stroke:var(--accent);stroke-width:1px;}#d77db42cd3b [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#d77db42cd3b [data-look="neo"].node .neo-line path{stroke:var(--accent);filter:none;}#d77db42cd3b [data-look="neo"].node circle{stroke:var(--accent);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#d77db42cd3b [data-look="neo"].node circle .state-start{fill:var(--fg);}#d77db42cd3b [data-look="neo"].icon-shape .icon{fill:var(--accent);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#d77db42cd3b [data-look="neo"].icon-shape .icon-neo path{stroke:var(--accent);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#d77db42cd3b :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}</style><g><marker id="d77db42cd3b_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="d77db42cd3b_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="d77db42cd3b_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="d77db42cd3b_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="d77db42cd3b_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="d77db42cd3b_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="d77db42cd3b_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="d77db42cd3b_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="d77db42cd3b_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="d77db42cd3b_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="d77db42cd3b_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="d77db42cd3b_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"><g class="cluster" id="d77db42cd3b-gh" data-look="neo"><rect style="" x="330.015625" y="12" width="1213.609375" height="420.64869689941406"></rect><g class="cluster-label" transform="translate(911.609375, 12)"><foreignObject width="50.421875" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5;"><span class="nodeLabel"><p>GitHub</p></span></div></foreignObject></g></g></g><g class="edges edgePaths"><path d="M506.015625,312.64869689941406L526.015625,312.64869689941406" id="d77db42cd3b-L_issue_pr_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 16 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_issue_pr_0" data-points="W3sieCI6NTA2LjAxNTYyNSwieSI6MzEyLjY0ODY5Njg5OTQxNDA2fSx7IngiOjUzMC4wMTU2MjUsInkiOjMxMi42NDg2OTY4OTk0MTQwNn1d" data-look="neo" marker-end="url(#d77db42cd3b_flowchart-v2-pointEnd-margin)"></path><path d="M682.015625,312.64869689941406L702.015625,312.64869689941406" id="d77db42cd3b-L_pr_ci_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 16 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_pr_ci_0" data-points="W3sieCI6NjgyLjAxNTYyNSwieSI6MzEyLjY0ODY5Njg5OTQxNDA2fSx7IngiOjcwNi4wMTU2MjUsInkiOjMxMi42NDg2OTY4OTk0MTQwNn1d" data-look="neo" marker-end="url(#d77db42cd3b_flowchart-v2-pointEnd-margin)"></path><path d="M898.015625,312.64869689941406L975.625,312.64869689941406" id="d77db42cd3b-L_ci_merge_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 73.609375 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_ci_merge_0" data-points="W3sieCI6ODk4LjAxNTYyNSwieSI6MzEyLjY0ODY5Njg5OTQxNDA2fSx7IngiOjk3OS42MjUsInkiOjMxMi42NDg2OTY4OTk0MTQwNn1d" data-look="neo" marker-end="url(#d77db42cd3b_flowchart-v2-pointEnd-margin)"></path><path d="M1131.625,312.64869689941406L1154.5539321881345,312.64869689941406Q1161.625,312.64869689941406 1161.625,305.5776290875486L1161.625,236.41976471127953Q1161.625,229.34869689941405 1168.6960678118655,229.34869689941405L1187.625,229.34869689941405" id="d77db42cd3b-L_merge_build_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 129.97174072265625 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_merge_build_0" data-points="W3sieCI6MTEzMS42MjUsInkiOjMxMi42NDg2OTY4OTk0MTQwNn0seyJ4IjoxMTYxLjYyNSwieSI6MzEyLjY0ODY5Njg5OTQxNDA2fSx7IngiOjExNjEuNjI1LCJ5IjoyMjkuMzQ4Njk2ODk5NDE0MDV9LHsieCI6MTE5MS42MjUsInkiOjIyOS4zNDg2OTY4OTk0MTQwNX1d" data-look="neo" marker-end="url(#d77db42cd3b_flowchart-v2-pointEnd-margin)"></path><path d="M1131.625,217.64869689941406L1187.625,217.64869689941406" id="d77db42cd3b-L_cron_build_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 52 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_cron_build_0" data-points="W3sieCI6MTEzMS42MjUsInkiOjIxNy42NDg2OTY4OTk0MTQwNn0seyJ4IjoxMTkxLjYyNSwieSI6MjE3LjY0ODY5Njg5OTQxNDA2fV0=" data-look="neo" marker-end="url(#d77db42cd3b_flowchart-v2-pointEnd-margin)"></path><path d="M1127.625,102.57434844970703L1154.5539321881345,102.57434844970703Q1161.625,102.57434844970703 1161.625,109.6454162615725L1161.625,198.8776290875486Q1161.625,205.94869689941407 1168.6960678118655,205.94869689941407L1187.625,205.94869689941407" id="d77db42cd3b-L_api_build_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 154.04603576660156 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_api_build_0" data-points="W3sieCI6MTEyNy42MjUsInkiOjEwMi41NzQzNDg0NDk3MDcwM30seyJ4IjoxMTYxLjYyNSwieSI6MTAyLjU3NDM0ODQ0OTcwNzAzfSx7IngiOjExNjEuNjI1LCJ5IjoyMDUuOTQ4Njk2ODk5NDE0MDd9LHsieCI6MTE5MS42MjUsInkiOjIwNS45NDg2OTY4OTk0MTQwN31d" data-look="neo" marker-end="url(#d77db42cd3b_flowchart-v2-pointEnd-margin)"></path><path d="M1343.625,217.64869689941406L1363.625,217.64869689941406" id="d77db42cd3b-L_build_pages_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 16 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_build_pages_0" data-points="W3sieCI6MTM0My42MjUsInkiOjIxNy42NDg2OTY4OTk0MTQwNn0seyJ4IjoxMzY3LjYyNSwieSI6MjE3LjY0ODY5Njg5OTQxNDA2fV0=" data-look="neo" marker-end="url(#d77db42cd3b_flowchart-v2-pointEnd-margin)"></path><path d="M156,102.57434844970703L320.015625,102.57434844970703L979.625,102.57434844970703" id="d77db42cd3b-L_priv_api_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_priv_api_0" data-points="W3sieCI6MTU2LCJ5IjoxMDIuNTc0MzQ4NDQ5NzA3MDN9LHsieCI6MzIwLjAxNTYyNSwieSI6MTAyLjU3NDM0ODQ0OTcwNzAzfSx7IngiOjk4My42MjUsInkiOjEwMi41NzQzNDg0NDk3MDcwM31d" data-look="neo" marker-end="url(#d77db42cd3b_flowchart-v2-pointEnd-margin)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(938.8203125, 312.14869689941406)"><g class="label" data-id="L_ci_merge_0" transform="translate(-16.8046875, -10.5)"><foreignObject width="33.609375" height="21"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel"><p>xanh</p></span></div></foreignObject></g></g><g class="edgeLabel" transform="translate(238.0078125, 102.07434844970703)"><g class="label" data-id="L_priv_api_0" transform="translate(-42.0078125, -10.5)"><foreignObject width="84.015625" height="21"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel"><p>chỉ con số</p></span></div></foreignObject></g></g></g><g class="nodes"><g class="node default" id="d77db42cd3b-flowchart-issue-0" data-look="neo" transform="translate(430.015625, 312.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Issue: ý tưởng</p></span></div></foreignObject></g></g><g class="node default" id="d77db42cd3b-flowchart-pr-1" data-look="neo" transform="translate(606.015625, 312.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>PR: bản nháp</p></span></div></foreignObject></g></g><g class="node default" id="d77db42cd3b-flowchart-ci-3" data-look="neo" transform="translate(802.015625, 312.64869689941406)"><polygon points="96,0 192,-96 96,-192 0,-96" class="label-container" transform="translate(-95.5, 96)"></polygon><g class="label" style="" transform="translate(-60, -21)"><rect></rect><foreignObject width="120" height="42"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Actions: kiểm tra</p></span></div></foreignObject></g></g><g class="node default" id="d77db42cd3b-flowchart-merge-5" data-look="neo" transform="translate(1055.625, 312.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Merge</p></span></div></foreignObject></g></g><g class="node default" id="d77db42cd3b-flowchart-build-7" data-look="neo" transform="translate(1267.625, 217.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Actions: build</p></span></div></foreignObject></g></g><g class="node default" id="d77db42cd3b-flowchart-cron-8" data-look="neo" transform="translate(1055.625, 217.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Cron hằng ngày</p></span></div></foreignObject></g></g><g class="node default" id="d77db42cd3b-flowchart-api-10" data-look="neo" transform="translate(1055.625, 102.57434844970703)"><path d="M0,13.382899628252789 a72,13.382899628252789 0,0,0 144,0 a72,13.382899628252789 0,0,0 -144,0 l0,58.38289962825279 a72,13.382899628252789 0,0,0 144,0 l0,-58.38289962825279" class="basic label-container outer-path" style="" transform="translate(-72, -42.57434944237918)"></path><g class="label" style="" transform="translate(-60, -0.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>GraphQL API</p></span></div></foreignObject></g></g><g class="node default" id="d77db42cd3b-flowchart-pages-13" data-look="neo" transform="translate(1443.625, 217.64869689941406)"><rect class="basic label-container" style="" x="-76" y="-22.5" width="152" height="45"></rect><g class="label" style="" transform="translate(-60, -10.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Pages</p></span></div></foreignObject></g></g><g class="node default" id="d77db42cd3b-flowchart-priv-14" data-look="neo" transform="translate(84, 102.57434844970703)"><path d="M0,13.382899628252789 a72,13.382899628252789 0,0,0 144,0 a72,13.382899628252789 0,0,0 -144,0 l0,58.38289962825279 a72,13.382899628252789 0,0,0 144,0 l0,-58.38289962825279" class="basic label-container outer-path" style="" transform="translate(-72, -42.57434944237918)"></path><g class="label" style="" transform="translate(-60, -0.5)"><rect></rect><foreignObject width="120" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Repo private</p></span></div></foreignObject></g></g></g></g></g><defs><filter id="d77db42cd3b-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="var(--fg)"></feDropShadow></filter></defs><defs><filter id="d77db42cd3b-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="var(--fg)"></feDropShadow></filter></defs></svg><figcaption>Repo là CMS, GitHub API là nguồn số liệu, Actions kiểm tra và build, Pages phục vụ site.</figcaption></figure>
+  <div class="prose"><table tabindex="0" aria-labelledby="pipeline-title">
+      <thead><tr><th scope="col">Tên</th><th scope="col">Chạy khi</th><th scope="col">Job</th></tr></thead>
+      <tbody>
+        
+        <tr>
+          <td>Dependabot auto-merge <code>dependabot-auto-merge.yml</code></td>
+          <td>pull_request</td>
+          <td>auto-merge</td>
+        </tr>
+        
+        <tr>
+          <td>Deploy <code>deploy.yml</code></td>
+          <td>push, schedule, workflow_dispatch <code>17 21 * * *</code></td>
+          <td>build, token-expiry</td>
+        </tr>
+        
+        <tr>
+          <td>Secret scan <code>gitleaks.yml</code></td>
+          <td>push, pull_request</td>
+          <td>gitleaks</td>
+        </tr>
+        
+        <tr>
+          <td>Monitor <code>monitor.yml</code></td>
+          <td>schedule, workflow_dispatch <code>23 */6 * * *</code> <code>41 0 * * 1</code></td>
+          <td>uptime, links</td>
+        </tr>
+        
+        <tr>
+          <td>PR check <code>pr.yml</code></td>
+          <td>pull_request</td>
+          <td>check</td>
+        </tr>
+        
+        <tr>
+          <td>Snapshot <code>snapshot.yml</code></td>
+          <td>push, workflow_dispatch</td>
+          <td>snapshot</td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section" id="decisions" aria-labelledby="decisions-title">
+  <p class="prompt">ls docs/adr/</p>
+  <h2 id="decisions-title">Quyết định kiến trúc</h2>
+  <ol class="links">
+    <li>0001. Site GitHub-native trên Eleventy</li><li>0002. Tên repo private nằm trong secret, không nằm trong `showcase.yml`</li><li>0003. Leak guard là bước build bắt buộc</li><li>0004. `SHOWCASE_TOKEN` cho mọi repo nhưng chỉ có quyền Metadata</li><li>0005. Mức riêng tư: kín đáo, không ẩn danh tuyệt đối</li><li>0006. Ba ngôn ngữ VI, EN, JA; mặc định tiếng Việt</li><li>0007. Repo ngoài GitHub: import repo cá nhân, giữ nguyên repo khách hàng và đọc qua API</li><li>0008. Tìm kiếm, OG image và CSP sinh lúc build, không có dịch vụ chạy</li><li>0009. Snapshot theo năm nằm ở nhánh `snapshots`, Deploy ghép vào mỗi lần build</li><li>0010. Dependabot: gộp theo tuần, tự merge bản patch và minor trừ gói đổi giao diện</li><li>0012. Mã nguồn ở repo private trong org, site phát hành từ repo public của user</li><li>0013. Repo nguồn private nên commit không bắt email noreply</li>
+  </ol>
+</section>
+
+<section class="section" id="changelog" aria-labelledby="changelog-title">
+  <p class="prompt">head CHANGELOG.md</p>
+  <h2 id="changelog-title">Thay đổi gần đây</h2>
+  <ul class="links">
+    <li><time datetime="2026-12-05">2026-12-05</time> · Bài leak guard</li><li><time datetime="2026-12-04">2026-12-04</time> · Mã nguồn chuyển sang private</li><li><time datetime="2026-11-15">2026-11-15</time> · Sơ đồ ATKD OS</li><li><time datetime="2026-11-14">2026-11-14</time> · Sơ đồ ATKD OS</li><li><time datetime="2026-11-13">2026-11-13</time> · Case study, colophon và bản lưu theo năm</li>
+  </ul>
+</section>
+
+<section class="section" id="license" aria-labelledby="license-title">
+  <p class="prompt">cat LICENSE LICENSE-CONTENT</p>
+  <h2 id="license-title">License</h2>
+  <p>Nội dung theo CC BY 4.0, mã nguồn theo MIT. Font JetBrains Mono theo SIL OFL 1.1, tự host.</p>
+  <h2 id="security-title">Bảo mật</h2>
+  <p>Content-Security-Policy chỉ cho phép script của chính site; báo lỗ hổng theo security.txt.<a href="//atkd1890.github.io/.well-known/security.txt">/.well-known/security.txt</a></p>
+</section>
+
+  </main>
+  <footer class="wrap site-footer">
+    <p class="prompt">cat links.txt</p>
+    <nav aria-label="atkd1890">
+      <a href="https://atkd1890.me">atkd1890.me</a>
+      <a href="https://github.com/atkd1890">GitHub</a>
+      <a href="mailto:hi@atkd1890.me">hi@atkd1890.me</a>
+      <a href="/feed.xml">RSS</a>
+      <a href="/uses/">/uses</a>
+      <a href="/colophon/">/colophon</a>
+    </nav>
+    <p class="meta">
+      Nội dung <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Code MIT ·
+      Build <time datetime="2026-12-05T05:59:20.651Z">2026-12-05</time>
+      <span data-js hidden>· <button type="button" class="linklike" data-help-open>nhấn ? để xem phím tắt</button></span>
+      · Dữ liệu live, 312 lượt đóng góp
+    </p>
+  </footer>
+  <dialog id="palette" class="dialog palette" aria-label="bảng lệnh">
+    <div class="pal-input">
+      <span aria-hidden="true">$</span>
+      <label for="pal-q" class="visually-hidden">Tìm trang, bài viết, dự án và thao tác</label>
+      <input id="pal-q" type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="đi tới, tìm bài, bật tắt…">
+      <form method="dialog"><button type="submit" class="ctl">esc<span class="visually-hidden"> đóng</span></button></form>
+    </div>
+    <ul id="pal-list" role="listbox" aria-label="Kết quả" data-no-match="Không có kết quả." data-search-group="Blog"></ul>
+    <p class="pal-foot">↑↓ di chuyển · ↵ mở · esc đóng · ? phím tắt</p>
+  </dialog>
+  <dialog id="shortcuts" class="dialog" aria-labelledby="shortcuts-title">
+    <h2 id="shortcuts-title">Phím tắt</h2>
+    <dl class="keys">
+      <dt><kbd>⌘K</kbd> / <kbd>Ctrl K</kbd></dt><dd>Bảng lệnh</dd>
+      <dt><kbd>/</kbd></dt><dd>Tìm kiếm (bảng lệnh)</dd>
+      <dt><kbd>g</kbd> <kbd>h</kbd></dt><dd>Trang chủ</dd>
+      <dt><kbd>g</kbd> <kbd>w</kbd></dt><dd>Dự án tiêu biểu</dd>
+      <dt><kbd>g</kbd> <kbd>s</kbd></dt><dd>Số liệu</dd>
+      <dt><kbd>g</kbd> <kbd>b</kbd></dt><dd>Blog</dd>
+      <dt><kbd>?</kbd></dt><dd>Danh sách này</dd>
+      <dt><kbd>esc</kbd></dt><dd>Đóng</dd>
+    </dl>
+    <form method="dialog"><button type="submit" class="ctl ctl-wide">đóng</button></form>
+  </dialog>
+  <script type="application/json" id="palette-items">[{"id":"go-home","group":"Đi tới","label":"Trang chủ","href":"/","hint":"g h","keywords":"home top start"},{"id":"go-trajectory","group":"Đi tới","label":"Hành trình","href":"/#trajectory","hint":"","keywords":"trajectory eras timeline history"},{"id":"go-work","group":"Đi tới","label":"Dự án tiêu biểu","href":"/#work","hint":"g w","keywords":"work projects codenames"},{"id":"go-signals","group":"Đi tới","label":"Số liệu","href":"/#signals","hint":"g s","keywords":"signals stats heatmap languages contributions"},{"id":"go-stream","group":"Đi tới","label":"Bài viết","href":"/#stream","hint":"","keywords":"stream latest posts"},{"id":"go-blog","group":"Đi tới","label":"Blog","href":"/blog/","hint":"g b","keywords":"blog posts til links archive"},{"id":"go-tools","group":"Đi tới","label":"Công cụ & sân chơi","href":"/tools/","hint":"","keywords":"tools playground demos libraries"},{"id":"go-lab","group":"Đi tới","label":"Lab","href":"/lab/","hint":"","keywords":"lab benchmark ai experiments os agents"},{"id":"go-uses","group":"Đi tới","label":"Uses: công cụ đang dùng","href":"/uses/","hint":"","keywords":"uses setup stack editor hardware"},{"id":"go-colophon","group":"Đi tới","label":"Colophon: site dựng thế nào","href":"/colophon/","hint":"","keywords":"colophon how built stack pipeline adr license"},{"id":"work-atkd-os","group":"Dự án","label":"atkd-os","href":"/#work-atkd-os"},{"id":"work-signal-desk","group":"Dự án","label":"signal-desk","href":"/#work-signal-desk"},{"id":"work-atkd-ui","group":"Dự án","label":"atkd-ui","href":"/#work-atkd-ui"},{"id":"work-deal-hunters","group":"Dự án","label":"deal-hunters","href":"/#work-deal-hunters"},{"id":"work-shift-board","group":"Dự án","label":"shift-board","href":"/#work-shift-board"},{"id":"work-mmo-ui-kit","group":"Dự án","label":"mmo-ui-kit","href":"/#work-mmo-ui-kit"},{"id":"act-theme","group":"Thao tác","label":"Đổi giao diện sáng/tối","action":"theme","keywords":"theme dark light mode"},{"id":"act-sound","group":"Thao tác","label":"Bật/tắt âm thanh","action":"sound","keywords":"sound audio mute"},{"id":"act-help","group":"Thao tác","label":"Phím tắt","action":"help","hint":"?","keywords":"keys help shortcuts"},{"id":"out-hub","group":"Liên kết","label":"atkd1890.me","href":"https://atkd1890.me","keywords":"hub personas"},{"id":"out-github","group":"Liên kết","label":"GitHub","href":"https://github.com/atkd1890"},{"id":"out-mail","group":"Liên kết","label":"hi@atkd1890.me","href":"mailto:hi@atkd1890.me","keywords":"email contact"}]</script>
+</body>
+</html>
