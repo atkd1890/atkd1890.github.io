@@ -1,0 +1,4 @@
+Contact: mailto:hi@atkd1890.me
+Expires: 2027-06-24T01:13:57Z
+Preferred-Languages: vi, en, ja
+Canonical: https://atkd1890.github.io/.well-known/security.txt
