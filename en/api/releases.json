@@ -1,0 +1,2075 @@
+[
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2027-01-01",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2027-01-01",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 17,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "UI kit shared by the company repos",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Brand websites of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Web and apps for people outside the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "kit-agent",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Skills and templates for coding agents. Everything lives in files in your repo.",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-30",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-30",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 22,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-29",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 17,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-29",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "The site you are reading",
+    "commits": 18,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Personal AI lab on a Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Signal bot for personal finance",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Design system shared by every repo on the account",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bot comparing online prices with buyback prices in Japan",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bot tracking IPO share lotteries in Japan",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bot reminding of lottery sales for limited goods in Japan",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "jxsj-auto-suite",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Automation toolkit for an MMO game",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "UI kit shared by the company repos",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Brand websites of the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Web and apps for people outside the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-browser-tools",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Personal project",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "The site you are reading",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "UI kit shared by the company repos",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-26",
+    "title": "New home page: one character centre stage, a new scene for every role",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-25",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-25",
+    "title": "Personal AI lab on a Mac",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-24",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Personal AI lab on a Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Design system shared by every repo on the account",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bot comparing online prices with buyback prices in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bot tracking IPO share lotteries in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bot reminding of lottery sales for limited goods in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "jxsj-auto-suite",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Automation toolkit for an MMO game",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "UI kit shared by the company repos",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-browser-tools",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Personal project",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "jxsj-auto-suite",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Automation toolkit for an MMO game",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 21,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "UI kit shared by the company repos",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-21",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-21",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "UI kit shared by the company repos",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 30,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "UI kit shared by the company repos",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Brand websites of the company",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Web and apps for people outside the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "UI kit shared by the company repos",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Brand websites of the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Web and apps for people outside the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Personal AI lab on a Mac",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 19,
+    "shipped": []
+  },
+  {
+    "project": "ai-browser-tools",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Personal project",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-16",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 23,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-15",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-15",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 12,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-14",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-14",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Personal AI lab on a Mac",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-12",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 28,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-12",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 33,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-12",
+    "title": "UI kit shared by the company repos",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Agent toolkit shared by the company repos",
+    "commits": 39,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "UI kit shared by the company repos",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Brand websites of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Web and apps for people outside the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "The site you are reading",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "Brand websites of the company",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "Web and apps for people outside the company",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 29,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "Brand websites of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "Web and apps for people outside the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-08",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-08",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-07",
+    "title": "Personal AI lab on a Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-07",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-06",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-06",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 14,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-06",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "The site you are reading",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Personal AI lab on a Mac",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 36,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Brand websites of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Web and apps for people outside the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Personal AI lab on a Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 39,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Brand websites of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Web and apps for people outside the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Personal AI lab on a Mac",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Design system shared by every repo on the account",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Bot comparing online prices with buyback prices in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Bot tracking IPO share lotteries in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Bot reminding of lottery sales for limited goods in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 70,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 32,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Brand websites of the company",
+    "commits": 22,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Web and apps for people outside the company",
+    "commits": 37,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-02",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-01",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-30",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "Brand websites of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "Web and apps for people outside the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 47,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 26,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "Brand websites of the company",
+    "commits": 17,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "Web and apps for people outside the company",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 52,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 21,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Brand websites of the company",
+    "commits": 12,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Web and apps for people outside the company",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 26,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "Brand websites of the company",
+    "commits": 13,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "Web and apps for people outside the company",
+    "commits": 14,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "Brand websites of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "Web and apps for people outside the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 39,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 12,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "Brand websites of the company",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "Web and apps for people outside the company",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Personal AI lab on a Mac",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 43,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Brand websites of the company",
+    "commits": 19,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Web and apps for people outside the company",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-19",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "Brand websites of the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "Web and apps for people outside the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-15",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-15",
+    "title": "The site you are reading",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-13",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-13",
+    "title": "First version of the devlog: rebuilt with Eleventy, three languages, search in every post",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-11-13",
+    "title": "Personal AI lab on a Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-12",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 34,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-12",
+    "title": "Building a GitHub-native portfolio when most of my work is private",
+    "commits": 29,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-11",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-09",
+    "title": "My introduction page, atkd1890.me",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-09",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-08",
+    "title": "Hub launch: parallax home page, three languages, light and dark",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-08",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-06",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-05",
+    "title": "Freelance attendance and shift product for a business client",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "Brand websites of the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "Web and apps for people outside the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "Data infrastructure and base services of the company",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "Brand websites of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "Web and apps for people outside the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-24",
+    "title": "Personal AI lab on a Mac",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-23",
+    "title": "Personal AI lab on a Mac",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-20",
+    "title": "Personal AI lab on a Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Personal AI lab on a Mac",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Bot comparing online prices with buyback prices in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Bot tracking IPO share lotteries in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Bot reminding of lottery sales for limited goods in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-18",
+    "title": "Personal AI lab on a Mac",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-10-18",
+    "title": "Signal bot for personal finance",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-10-18",
+    "title": "Bot tracking IPO share lotteries in Japan",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Personal AI lab on a Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Signal bot for personal finance",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Design system shared by every repo on the account",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Bot comparing online prices with buyback prices in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Bot tracking IPO share lotteries in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Bot reminding of lottery sales for limited goods in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-13",
+    "title": "Personal AI lab on a Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-12",
+    "title": "Personal AI lab on a Mac",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-09-02",
+    "title": "Bot tracking IPO share lotteries in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-19",
+    "title": "Signal bot for personal finance",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-13",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "Signal bot for personal finance",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "Bot comparing online prices with buyback prices in Japan",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "Bot tracking IPO share lotteries in Japan",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "Bot reminding of lottery sales for limited goods in Japan",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-08",
+    "title": "Signal bot for personal finance",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-08-08",
+    "title": "Bot comparing online prices with buyback prices in Japan",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-07",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-06",
+    "title": "Signal bot for personal finance",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-08-02",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-07-31",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-06-20",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-06-19",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-06-18",
+    "title": "Internal dashboard and business workers of the company",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-06-09",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-06-06",
+    "title": "Signal bot for personal finance",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-05-26",
+    "title": "Personal AI lab on a Mac",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-rtx",
+    "tag": null,
+    "date": "2026-05-26",
+    "title": "Personal AI lab on a GPU box",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-05-24",
+    "title": "Personal AI lab on a Mac",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-rtx",
+    "tag": null,
+    "date": "2026-05-24",
+    "title": "Personal AI lab on a GPU box",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-24",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-23",
+    "title": "Signal bot for personal finance",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-22",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-21",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-12",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-05-11",
+    "title": "Personal AI lab on a Mac",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-03",
+    "title": "Signal bot for personal finance",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-04-17",
+    "title": "Signal bot for personal finance",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-04-15",
+    "title": "Signal bot for personal finance",
+    "commits": 1,
+    "shipped": []
+  }
+]
+

@@ -1,0 +1,2051 @@
+[
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Site bạn đang đọc",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "kit-agent",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Skills and templates for coding agents. Everything lives in files in your repo.",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-30",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-30",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 22,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-29",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 17,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-29",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Site bạn đang đọc",
+    "commits": 18,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Design system dùng chung cho mọi repo trong tài khoản",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bot so giá mua online với giá thu mua lại ở Nhật",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bot theo dõi lịch bốc thăm mua cổ phiếu IPO ở Nhật",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bot nhắc hạn bốc thăm mua hàng giới hạn ở Nhật",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "jxsj-auto-suite",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bộ công cụ tự động cho một game MMO",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-browser-tools",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Dự án cá nhân",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "Site bạn đang đọc",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-26",
+    "title": "Trang chủ mới: một nhân vật đứng giữa màn hình, đổi vai thì đổi cảnh",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-25",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-25",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-24",
+    "title": "Site bạn đang đọc",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Design system dùng chung cho mọi repo trong tài khoản",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bot so giá mua online với giá thu mua lại ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bot theo dõi lịch bốc thăm mua cổ phiếu IPO ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bot nhắc hạn bốc thăm mua hàng giới hạn ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "jxsj-auto-suite",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bộ công cụ tự động cho một game MMO",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-browser-tools",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Dự án cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Site bạn đang đọc",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "jxsj-auto-suite",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Bộ công cụ tự động cho một game MMO",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 21,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-21",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-21",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 30,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Site bạn đang đọc",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 19,
+    "shipped": []
+  },
+  {
+    "project": "ai-browser-tools",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Dự án cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-16",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 23,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-15",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-15",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 12,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-14",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-14",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-12",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 28,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-12",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 33,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-12",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "commits": 39,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Bộ UI dùng chung giữa các repo của công ty",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "Site bạn đang đọc",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 29,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-08",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-08",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-07",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-07",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-06",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-06",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 14,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-06",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Site bạn đang đọc",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 36,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Site bạn đang đọc",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 39,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Site bạn đang đọc",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Design system dùng chung cho mọi repo trong tài khoản",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Bot so giá mua online với giá thu mua lại ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Bot theo dõi lịch bốc thăm mua cổ phiếu IPO ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Bot nhắc hạn bốc thăm mua hàng giới hạn ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 70,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 32,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 22,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 37,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-02",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-01",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-30",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 47,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 26,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 17,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 52,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 21,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 12,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "Site bạn đang đọc",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 26,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 13,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 14,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 39,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 12,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 43,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 19,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-19",
+    "title": "Site bạn đang đọc",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-15",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-15",
+    "title": "Site bạn đang đọc",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-13",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-13",
+    "title": "Devlog bản đầu: dựng lại bằng Eleventy, ba ngôn ngữ, tìm trong mọi bài",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-11-13",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-12",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 34,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-12",
+    "title": "Dựng portfolio trên GitHub khi phần lớn công việc là private",
+    "commits": 29,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-11",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-09",
+    "title": "Trang giới thiệu của mình, atkd1890.me",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-09",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-08",
+    "title": "Launch hub: trang chủ parallax, ba ngôn ngữ, sáng và tối",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-08",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-06",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-05",
+    "title": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "Website giới thiệu của các thương hiệu trong công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "Web và app cho người dùng bên ngoài của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-24",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-23",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-20",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Bot so giá mua online với giá thu mua lại ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Bot theo dõi lịch bốc thăm mua cổ phiếu IPO ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Bot nhắc hạn bốc thăm mua hàng giới hạn ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-18",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-10-18",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-10-18",
+    "title": "Bot theo dõi lịch bốc thăm mua cổ phiếu IPO ở Nhật",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Design system dùng chung cho mọi repo trong tài khoản",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Bot so giá mua online với giá thu mua lại ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Bot theo dõi lịch bốc thăm mua cổ phiếu IPO ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Bot nhắc hạn bốc thăm mua hàng giới hạn ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-13",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-12",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-09-02",
+    "title": "Bot theo dõi lịch bốc thăm mua cổ phiếu IPO ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-19",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-13",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "Bot so giá mua online với giá thu mua lại ở Nhật",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "Bot theo dõi lịch bốc thăm mua cổ phiếu IPO ở Nhật",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "Bot nhắc hạn bốc thăm mua hàng giới hạn ở Nhật",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-08",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-08-08",
+    "title": "Bot so giá mua online với giá thu mua lại ở Nhật",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-07",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-06",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-08-02",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-07-31",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-06-20",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-06-19",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-06-18",
+    "title": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-06-09",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-06-06",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-05-26",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-rtx",
+    "tag": null,
+    "date": "2026-05-26",
+    "title": "Lab AI cá nhân trên máy GPU",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-05-24",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-rtx",
+    "tag": null,
+    "date": "2026-05-24",
+    "title": "Lab AI cá nhân trên máy GPU",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-24",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-23",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-22",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-21",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-12",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-05-11",
+    "title": "Lab AI cá nhân trên máy Mac",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-03",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-04-17",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-04-15",
+    "title": "Bot tín hiệu cho tài chính cá nhân",
+    "commits": 1,
+    "shipped": []
+  }
+]
+

@@ -1,0 +1,35 @@
+[
+  {
+    "date": "2026-12-26",
+    "field": "design",
+    "type": "log",
+    "project": "hub",
+    "title": "新しいトップページ：中央に一人、役割が変わると場面も変わる",
+    "url": "https://atkd1890.github.io/ja/posts/new-hub-home/"
+  },
+  {
+    "date": "2026-11-13",
+    "field": "code",
+    "type": "log",
+    "project": "devlog",
+    "title": "devlog の最初の版：Eleventy で作り直し、三言語、全記事を検索",
+    "url": "https://atkd1890.github.io/ja/posts/eleventy-rebuild/"
+  },
+  {
+    "date": "2026-11-12",
+    "field": "code",
+    "type": "deep-dive",
+    "project": "devlog",
+    "title": "仕事の大半が非公開でも、GitHub だけでポートフォリオを作る",
+    "url": "https://atkd1890.github.io/ja/posts/github-native-portfolio/"
+  },
+  {
+    "date": "2026-11-08",
+    "field": "design",
+    "type": "log",
+    "project": "hub",
+    "title": "Hub 公開：パララックスのトップページ、三言語、ライトとダーク",
+    "url": "https://atkd1890.github.io/ja/posts/hub-launch/"
+  }
+]
+

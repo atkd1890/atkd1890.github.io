@@ -1,0 +1,2051 @@
+[
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "いま読んでいるこのサイト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "kit-agent",
+    "tag": null,
+    "date": "2026-12-31",
+    "title": "Skills and templates for coding agents. Everything lives in files in your repo.",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-30",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-30",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 22,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-29",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 17,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-29",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "いま読んでいるこのサイト",
+    "commits": 18,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "アカウント内の全リポジトリで共有するデザインシステム",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "ネット価格と買取価格を比べるボット",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "IPO の抽選日程を追うボット",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "限定品の抽選販売の締切を知らせるボット",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "jxsj-auto-suite",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "MMO ゲーム向けの自動化ツール",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-browser-tools",
+    "tag": null,
+    "date": "2026-12-28",
+    "title": "個人プロジェクト",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "いま読んでいるこのサイト",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-27",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-26",
+    "title": "新しいトップページ：中央に一人、役割が変わると場面も変わる",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-25",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-25",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-24",
+    "title": "いま読んでいるこのサイト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "アカウント内の全リポジトリで共有するデザインシステム",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "ネット価格と買取価格を比べるボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "IPO の抽選日程を追うボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "限定品の抽選販売の締切を知らせるボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "jxsj-auto-suite",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "MMO ゲーム向けの自動化ツール",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-browser-tools",
+    "tag": null,
+    "date": "2026-12-23",
+    "title": "個人プロジェクト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "いま読んでいるこのサイト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "jxsj-auto-suite",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "MMO ゲーム向けの自動化ツール",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 21,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-22",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-21",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-21",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-20",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 30,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-19",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-18",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "いま読んでいるこのサイト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 19,
+    "shipped": []
+  },
+  {
+    "project": "ai-browser-tools",
+    "tag": null,
+    "date": "2026-12-17",
+    "title": "個人プロジェクト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-16",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 23,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-15",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-15",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 12,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-14",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-14",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-13",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-12",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 28,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-12",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 33,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-12",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-agent-kit",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "社内リポジトリ共通のエージェント用ツール",
+    "commits": 39,
+    "shipped": []
+  },
+  {
+    "project": "thn-ui-kit",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "社内リポジトリ共通の UI キット",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-11",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "いま読んでいるこのサイト",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-10",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 29,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-09",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-08",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-08",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-07",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-07",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-06",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-06",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 14,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-06",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "いま読んでいるこのサイト",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 36,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-05",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "いま読んでいるこのサイト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 39,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-04",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "いま読んでいるこのサイト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "アカウント内の全リポジトリで共有するデザインシステム",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "ネット価格と買取価格を比べるボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "IPO の抽選日程を追うボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "限定品の抽選販売の締切を知らせるボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 70,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 32,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 22,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-12-03",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 37,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-02",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-12-01",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-30",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-29",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 47,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 26,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 17,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-28",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 52,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 21,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 12,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-27",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "いま読んでいるこのサイト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 26,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 15,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 13,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-26",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 14,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-25",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 39,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 12,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-24",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 43,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 19,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-23",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 16,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-19",
+    "title": "いま読んでいるこのサイト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-11-18",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-15",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-15",
+    "title": "いま読んでいるこのサイト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-13",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 8,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-13",
+    "title": "devlog の最初の版：Eleventy で作り直し、三言語、全記事を検索",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-11-13",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-12",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 34,
+    "shipped": []
+  },
+  {
+    "project": "devlog",
+    "tag": null,
+    "date": "2026-11-12",
+    "title": "仕事の大半が非公開でも、GitHub だけでポートフォリオを作る",
+    "commits": 29,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-11",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-09",
+    "title": "自己紹介のサイト、atkd1890.me",
+    "commits": 10,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-09",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "hub",
+    "tag": null,
+    "date": "2026-11-08",
+    "title": "Hub 公開：パララックスのトップページ、三言語、ライトとダーク",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-08",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-06",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "shift-board",
+    "tag": null,
+    "date": "2026-11-05",
+    "title": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-10-30",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-infra",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "会社のデータ基盤と共通サービス",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "thn-sites",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "会社の各ブランドの紹介サイト",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "thn-platforms",
+    "tag": null,
+    "date": "2026-10-29",
+    "title": "社外の利用者向けの Web とアプリ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-24",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-23",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-20",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "ネット価格と買取価格を比べるボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "IPO の抽選日程を追うボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-10-19",
+    "title": "限定品の抽選販売の締切を知らせるボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-18",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 5,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-10-18",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-10-18",
+    "title": "IPO の抽選日程を追うボット",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "design-system",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "アカウント内の全リポジトリで共有するデザインシステム",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "ネット価格と買取価格を比べるボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "IPO の抽選日程を追うボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-10-17",
+    "title": "限定品の抽選販売の締切を知らせるボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-13",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-10-12",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 6,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-09-02",
+    "title": "IPO の抽選日程を追うボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-19",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-13",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "ネット価格と買取価格を比べるボット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ipo-chusen-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "IPO の抽選日程を追うボット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "gentei-ev-bot",
+    "tag": null,
+    "date": "2026-08-09",
+    "title": "限定品の抽選販売の締切を知らせるボット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-08",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "kaitori-arb-bot",
+    "tag": null,
+    "date": "2026-08-08",
+    "title": "ネット価格と買取価格を比べるボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-07",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-08-06",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-08-02",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-07-31",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-06-20",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-06-19",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 4,
+    "shipped": []
+  },
+  {
+    "project": "thn-os",
+    "tag": null,
+    "date": "2026-06-18",
+    "title": "社内のダッシュボードと業務ワーカー",
+    "commits": 3,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-06-09",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-06-06",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 9,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-05-26",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-rtx",
+    "tag": null,
+    "date": "2026-05-26",
+    "title": "GPU マシンで動かす個人の AI ラボ",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-05-24",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-rtx",
+    "tag": null,
+    "date": "2026-05-24",
+    "title": "GPU マシンで動かす個人の AI ラボ",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-24",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-23",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 7,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-22",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-21",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-12",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "ai-lab-mac",
+    "tag": null,
+    "date": "2026-05-11",
+    "title": "Mac で動かす個人の AI ラボ",
+    "commits": 1,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-05-03",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-04-17",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 2,
+    "shipped": []
+  },
+  {
+    "project": "etf-signal-bot",
+    "tag": null,
+    "date": "2026-04-15",
+    "title": "個人資産向けのシグナルボット",
+    "commits": 1,
+    "shipped": []
+  }
+]
+

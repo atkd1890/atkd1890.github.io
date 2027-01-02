@@ -1,0 +1,375 @@
+[
+  {
+    "project": "hub",
+    "id": 10,
+    "date": "2026-12-27",
+    "title": "Tốn ít phút GitHub Actions hơn mà không bỏ lớp kiểm tra nào",
+    "status": "使用中"
+  },
+  {
+    "project": "hub",
+    "id": 9,
+    "date": "2026-12-26",
+    "title": "Theme theo hệ thống, lựa chọn giữ trong một lượt ghé",
+    "status": "使用中"
+  },
+  {
+    "project": "hub",
+    "id": 8,
+    "date": "2026-12-25",
+    "title": "Hub đổi sang layout Avatar, thêm ba vai, bỏ Covers",
+    "status": "使用中"
+  },
+  {
+    "project": "hub",
+    "id": 7,
+    "date": "2026-12-05",
+    "title": "Dependabot tự merge bản minor và patch khi CI xanh",
+    "status": "使用中"
+  },
+  {
+    "project": "hub",
+    "id": 6,
+    "date": "2026-11-14",
+    "title": "Persona ATKD giấu mặt, không giấu danh tính",
+    "status": "使用中"
+  },
+  {
+    "project": "hub",
+    "id": 5,
+    "date": "2026-11-13",
+    "title": "Đếm click qua /go/ bằng Pages Functions và D1",
+    "status": "使用中"
+  },
+  {
+    "project": "hub",
+    "id": 4,
+    "date": "2026-11-12",
+    "title": "Persona thứ 8: ATKD Design",
+    "status": "変更あり"
+  },
+  {
+    "project": "hub",
+    "id": 3,
+    "date": "2026-11-12",
+    "title": "Script JavaScript Detections của Cloudflare",
+    "status": "使用中"
+  },
+  {
+    "project": "hub",
+    "id": 2,
+    "date": "2026-11-12",
+    "title": "Trang colophon",
+    "status": "使用中"
+  },
+  {
+    "project": "hub",
+    "id": 1,
+    "date": "2026-11-12",
+    "title": "Bộ test",
+    "status": "使用中"
+  },
+  {
+    "project": "devlog",
+    "id": 25,
+    "date": "2026-12-27",
+    "title": "プロジェクトの状態と git ツリーは GitHub から",
+    "status": "使用中",
+    "chosen": "最後のコミットで進行中か休止中かを決め、GitHub のアーカイブを保管とする。一覧は時間軸に、git ツリーは各プロジェクトのページに。",
+    "rejected": [
+      "状態を手入力のままにする",
+      "コミットを一つずつ描く"
+    ],
+    "cost": "PR は種類だけを読み題名は読まない。控えめだが、伝わる量は減る。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 24,
+    "date": "2026-12-27",
+    "title": "コミットと PR は週に一度読み、三つの仕事に使う",
+    "status": "使用中",
+    "chosen": "スクリプトが前回以降のコミットと PR を集め、読む時点で顧客名を隠す。Claude が三つとも提案し、自分が選んで確認する。",
+    "rejected": [
+      "GitHub Actions や Cloudflare Worker で動かす",
+      "行数やコミット数で話題を選ぶ"
+    ],
+    "cost": "自分のマシンが動いている間しか実行されず、顧客の言葉の一覧は手で足す必要がある。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 23,
+    "date": "2026-12-27",
+    "title": "チェックは減らさず、GitHub Actions の使用時間を減らす",
+    "status": "使用中",
+    "chosen": "待つのは GitHub に任せ、軽い処理は小さなマシンで動かす。共有画像はキャッシュから取り、パッケージ更新は月一回にし、6 時間ごとの死活確認はやめる。",
+    "rejected": [
+      "テストやシークレットスキャンを減らす",
+      "無料にするためにソースを公開する"
+    ],
+    "cost": "デプロイ時以外にサイトが落ちても、自動の知らせはない。ドキュメントだけの PR はブラウザテストを省くため、表示崩れの発見が PR 一つ分遅れることがある。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 22,
+    "date": "2026-12-27",
+    "title": "すべてのプロジェクトに詳細ページ",
+    "status": "使用中",
+    "chosen": "個人と studio のリポジトリすべてからワークフロー名、工程名、テスト数、色を読み、共通の枠に入れる。会社と顧客のプロジェクトはアーキテクチャと数字だけを出す。データのない節は隠す。",
+    "rejected": [
+      "プロジェクトごとに手で書く",
+      "会社や顧客のワークフロー名と工程名も出す"
+    ],
+    "cost": "非公開リポジトリのワークフロー名と工程名が公開され、ビルドごとの GitHub への問い合わせも増える。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 21,
+    "date": "2026-12-27",
+    "title": "全プロジェクトの決定と、プロジェクトページの共通の枠",
+    "status": "使用中",
+    "chosen": "全リポジトリの記録から番号、日付、題名を読む。会社と顧客のプロジェクトは件数だけ。サイトの作り方は devlog のプロジェクトページにまとめた。",
+    "rejected": [
+      "非公開リポジトリの記録の本文まで載せる",
+      "作業ごとの計画や Notion 上の決定まで数える"
+    ],
+    "cost": "題名は元の言語のままで、organization のリポジトリの決定は週に一度の更新で、ほかより遅れる。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 20,
+    "date": "2026-12-27",
+    "title": "全リポジトリに同じルール",
+    "status": "使用中",
+    "chosen": "色はプロジェクトの区分に合わせる。デプロイは workflow の名前で見分ける。道具は各リポジトリのファイルから読み、共通の一覧にある名前だけを載せる。",
+    "rejected": [
+      "リポジトリごとに workflow と道具を手で書く",
+      "見つかったパッケージをすべて載せる"
+    ],
+    "cost": "一覧にない技術は表示されず、変わった名前のデプロイ用 workflow は数えられない。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 19,
+    "date": "2026-12-27",
+    "title": "全リポジトリに読み取り専用トークン一つ",
+    "status": "使用中",
+    "chosen": "個人リポジトリ全体に読み取り専用トークン一つ、ファイルも読める。studio にも同じ権限のトークン一つ。会社と顧客の organization 用トークンはコードのファイルを開けない。",
+    "rejected": [
+      "hub 専用のトークン",
+      "会社と顧客のコードも読ませる"
+    ],
+    "cost": "トークンが漏れれば、個人リポジトリのコードも漏れる。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 18,
+    "date": "2026-12-27",
+    "title": "メインブランチに入ればリリース済み",
+    "status": "使用中",
+    "chosen": "メインブランチのコミットはリリース済み、開いている PR は未リリース。全プロジェクト同じ数え方で、手作業のラベルはなし。",
+    "rejected": [
+      "GitHub のパッケージ版リリースを待つ",
+      "マージ済みの PR だけを数える"
+    ],
+    "cost": "hub と devlog 以外は、どこかで動いているかどうかまでは分からない。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 17,
+    "date": "2026-12-27",
+    "title": "全プロジェクトのコミットを数える",
+    "status": "使用中",
+    "chosen": "GitHub がリポジトリごとに集計済みの日別コミット数を使う。トークンの権限は metadata のまま。",
+    "rejected": [
+      "トークンにコードを読ませて自分で数える",
+      "別のプログラムが数えて数字を送る"
+    ],
+    "cost": "直近 52 週分しかなく、ボットのコミットも含まれる。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 16,
+    "date": "2026-12-27",
+    "title": "運用は専用リポジトリではなく共通の仕組みへ",
+    "status": "使用中",
+    "chosen": "共通の仕組みを待つ。それまでは自分のパソコンで週に一度の作業が記事を提案し、自分が選んで承認する。",
+    "rejected": [
+      "このサイト専用の運用リポジトリを作る"
+    ],
+    "cost": "パソコンが切れていると、その週は提案が出ない。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 15,
+    "date": "2026-12-27",
+    "title": "codename を使うのは受託の仕事だけ",
+    "status": "使用中",
+    "chosen": "自分のリポジトリは本当の名前で自動的に載る。顧客のものは codename のままで、leak guard が探すリポジトリ名もそれだけにする。",
+    "rejected": [
+      "すべてに codename を付け、グループごとに接頭辞を足す"
+    ],
+    "cost": "自分の非公開リポジトリの名前は誰でも知ることができる。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 14,
+    "date": "2026-12-27",
+    "title": "デブログは独自のデザインシステムを持つ",
+    "status": "変更あり",
+    "chosen": "ゼロから描き直し、分野ごとに一色を割り当て、静的なページと GitHub から自動生成するページだけを残す。",
+    "rejected": [
+      "共通のデザインのまま色だけ変える",
+      "atkd1890.me の中立的な枠を使う"
+    ],
+    "cost": "画面をすべて作り直し、これからは二つのデザインシステムを維持することになる。",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 13,
+    "date": "2026-12-05",
+    "title": "noreply メールを必須にしない",
+    "status": "使用中",
+    "chosen": "コミットの作者名だけを確認する。",
+    "rejected": [],
+    "cost": "再び公開するなら、先に履歴を書き直す必要がある。",
+    "lookback": "それ以来、触る必要はなかった。"
+  },
+  {
+    "project": "devlog",
+    "id": 12,
+    "date": "2026-12-04",
+    "title": "ソースは非公開、公開するのはビルド結果だけ",
+    "status": "使用中",
+    "chosen": "ソースは非公開リポジトリに置き、ビルド結果を公開リポジトリへ送る。",
+    "rejected": [
+      "リポジトリは一つのまま公開する",
+      "新しいドメインを使う"
+    ],
+    "cost": "GitHub の branch protection と auto-merge を失う。",
+    "lookback": "二つに分ける方法はうまく動いている。ただし古い決定を二つ直し、新しい決定を一つ増やすことになった。"
+  },
+  {
+    "project": "devlog",
+    "id": 10,
+    "date": "2026-11-13",
+    "title": "Dependabot は月ごとにまとめ、小さな更新は自動マージ",
+    "status": "変更あり",
+    "chosen": "patch と minor をまとめ、CI が通れば自動マージ。major は人を待つ。",
+    "rejected": [
+      "手でマージする",
+      "Dependabot を止める"
+    ],
+    "cost": "テストで見つからなければ、壊れた minor が通ることがある。",
+    "lookback": "非公開化で GitHub の auto-merge が使えなくなり、CI を待つ workflow を自作した。これまでに 14 件が main に入った。"
+  },
+  {
+    "project": "devlog",
+    "id": 9,
+    "date": "2026-11-12",
+    "title": "毎年、サイトを一つ凍結して残す",
+    "status": "使用中",
+    "chosen": "ビルド結果を専用ブランチに置き、デプロイのたびに合わせる。12 月 31 日に自動で動く。",
+    "rejected": [
+      "デプロイのたびにタグから作り直す",
+      "artifact に保存する。90 日で消える"
+    ],
+    "cost": "禁止語を一つ足すと、古い保存版がデプロイを止めることがある。",
+    "lookback": "最初の 2026 年版は 12 月 27 日に手動で保存した。12 月 31 日の自動実行はこれから。"
+  },
+  {
+    "project": "devlog",
+    "id": 8,
+    "date": "2026-11-12",
+    "title": "検索、共有画像、CSP はビルド時に作る",
+    "status": "使用中",
+    "chosen": "Pagefind、Playwright、meta タグ。すべてビルド時に動く。",
+    "rejected": [
+      "API キーが要る検索サービス",
+      "サイト全体で共通の画像一枚"
+    ],
+    "cost": "ビルドで Chromium を入れる必要がある。",
+    "lookback": "更新が要るキーもサービスもない。デプロイ全体は通常 2 分。"
+  },
+  {
+    "project": "devlog",
+    "id": 7,
+    "date": "2026-11-12",
+    "title": "GitHub 外のリポジトリ：自分のものは移し、顧客のものは触らない",
+    "status": "変更あり",
+    "chosen": "個人のリポジトリは履歴ごと取り込む。顧客のものは API で読む。",
+    "rejected": [
+      "全部 GitHub に移す",
+      "GitHub Pages とは別のサイトを作る"
+    ],
+    "cost": "リポジトリを一つずつ自分で分類する必要がある。",
+    "lookback": "API で読む部分はまだ作っていない。その二つの時期は今もサンプルデータ。"
+  },
+  {
+    "project": "devlog",
+    "id": 6,
+    "date": "2026-11-12",
+    "title": "三つの言語、既定はベトナム語",
+    "status": "変更あり",
+    "chosen": "言語ごとに静的ページを一つ。ブラウザーに合わせた自動切り替えはしない。",
+    "rejected": [],
+    "cost": "UI の文字はすべて三言語分必要。",
+    "lookback": "最初の長い記事は三言語そろった。日本語版は人の目での確認がまだ必要。"
+  },
+  {
+    "project": "devlog",
+    "id": 5,
+    "date": "2026-11-12",
+    "title": "控えめにするが、完全な匿名にはしない",
+    "status": "変更あり",
+    "chosen": "身元が結び付くのは受け入れる。顧客、勤務先、非公開リポジトリの名前は出さない。",
+    "rejected": [],
+    "cost": "git の履歴を一度書き直し、全コミットのハッシュが変わった。",
+    "lookback": "この水準は保てている。一緒に決めたメールのルールは 23 日後に外した。"
+  },
+  {
+    "project": "devlog",
+    "id": 3,
+    "date": "2026-11-12",
+    "title": "Leak guard はビルドの必須ステップ",
+    "status": "変更あり",
+    "chosen": "公開前にビルド結果をスキャンし、一致したらデプロイを止める。ログに一致した値は出さない。",
+    "rejected": [],
+    "cost": "誤検知でもデプロイが止まる。一覧にないものは見つけられない。",
+    "lookback": "コミットの個人メールを禁じるルールは厳しすぎて、23 日後に外した。本文のスキャンはそのまま。"
+  },
+  {
+    "project": "devlog",
+    "id": 2,
+    "date": "2026-11-12",
+    "title": "非公開リポジトリの名前は secret に置く",
+    "status": "置き換え済み",
+    "chosen": "登録ファイルが受け付けるのは null か \"@secret\" だけ。本当の名前を書くとビルドが失敗する。",
+    "rejected": [],
+    "cost": "プロジェクトの追加に二つの手順が要る。",
+    "lookback": "自分のリポジトリには厳しすぎた。45 日後、対象は顧客のリポジトリだけになった。"
+  },
+  {
+    "project": "devlog",
+    "id": 1,
+    "date": "2026-11-12",
+    "title": "サイトはすべて GitHub 上で動かし、Eleventy で作る",
+    "status": "変更あり",
+    "chosen": "リポジトリが CMS、Actions が CI、Pages がホスティング。UI フレームワークは使わない。",
+    "rejected": [],
+    "cost": "CMS のようなエディターはない。",
+    "lookback": "83 回のデプロイのうち 81 回が成功、残り 2 回はキャンセル。間違いが一つ：公開リポジトリも見せる対象だと考えていたが、22 日後に非公開へ変えた。"
+  }
+]
+

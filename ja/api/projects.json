@@ -1,0 +1,195 @@
+[
+  {
+    "name": "hub",
+    "scope": "Personal",
+    "summary": "自己紹介のサイト、atkd1890.me",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "devlog",
+    "scope": "Personal",
+    "summary": "いま読んでいるこのサイト",
+    "languages": [
+      "JavaScript"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "ai-lab-mac",
+    "scope": "Personal",
+    "summary": "Mac で動かす個人の AI ラボ",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "ai-lab-rtx",
+    "scope": "Personal",
+    "summary": "GPU マシンで動かす個人の AI ラボ",
+    "languages": null,
+    "years": "2026",
+    "status": "休止中"
+  },
+  {
+    "name": "etf-signal-bot",
+    "scope": "Personal",
+    "summary": "個人資産向けのシグナルボット",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "design-system",
+    "scope": "Personal",
+    "summary": "アカウント内の全リポジトリで共有するデザインシステム",
+    "languages": [
+      "CSS"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "kaitori-arb-bot",
+    "scope": "Personal",
+    "summary": "ネット価格と買取価格を比べるボット",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "ipo-chusen-bot",
+    "scope": "Personal",
+    "summary": "IPO の抽選日程を追うボット",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "gentei-ev-bot",
+    "scope": "Personal",
+    "summary": "限定品の抽選販売の締切を知らせるボット",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "shift-board",
+    "scope": "Client",
+    "summary": "企業クライアント向けに受託開発した勤怠・シフト管理プロダクト",
+    "languages": [
+      "JavaScript"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "jxsj-auto-suite",
+    "scope": "Personal",
+    "summary": "MMO ゲーム向けの自動化ツール",
+    "languages": [
+      "C#"
+    ],
+    "years": "2016–",
+    "status": "進行中"
+  },
+  {
+    "name": "care-compass",
+    "scope": "Client",
+    "summary": "地域の人たちのための医療ハンドブック、WordPress 製",
+    "languages": [
+      "PHP"
+    ],
+    "years": "2023–2024",
+    "status": "休止中"
+  },
+  {
+    "name": "thn-os",
+    "scope": "Company",
+    "summary": "社内のダッシュボードと業務ワーカー",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "thn-infra",
+    "scope": "Company",
+    "summary": "会社のデータ基盤と共通サービス",
+    "languages": [
+      "HCL"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "thn-agent-kit",
+    "scope": "Company",
+    "summary": "社内リポジトリ共通のエージェント用ツール",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "thn-ui-kit",
+    "scope": "Company",
+    "summary": "社内リポジトリ共通の UI キット",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "thn-sites",
+    "scope": "Company",
+    "summary": "会社の各ブランドの紹介サイト",
+    "languages": null,
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "thn-platforms",
+    "scope": "Company",
+    "summary": "社外の利用者向けの Web とアプリ",
+    "languages": null,
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "ai-browser-tools",
+    "scope": "Personal",
+    "summary": "個人プロジェクト",
+    "languages": null,
+    "years": "2026–",
+    "status": "進行中"
+  },
+  {
+    "name": "kit-agent",
+    "scope": "Studio",
+    "summary": "Skills and templates for coding agents. Everything lives in files in your repo.",
+    "languages": [
+      "Shell"
+    ],
+    "years": "2026–",
+    "status": "進行中"
+  }
+]
+

@@ -1,0 +1,195 @@
+[
+  {
+    "name": "hub",
+    "scope": "Personal",
+    "summary": "My introduction page, atkd1890.me",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "devlog",
+    "scope": "Personal",
+    "summary": "The site you are reading",
+    "languages": [
+      "JavaScript"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "ai-lab-mac",
+    "scope": "Personal",
+    "summary": "Personal AI lab on a Mac",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "ai-lab-rtx",
+    "scope": "Personal",
+    "summary": "Personal AI lab on a GPU box",
+    "languages": null,
+    "years": "2026",
+    "status": "resting"
+  },
+  {
+    "name": "etf-signal-bot",
+    "scope": "Personal",
+    "summary": "Signal bot for personal finance",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "design-system",
+    "scope": "Personal",
+    "summary": "Design system shared by every repo on the account",
+    "languages": [
+      "CSS"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "kaitori-arb-bot",
+    "scope": "Personal",
+    "summary": "Bot comparing online prices with buyback prices in Japan",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "ipo-chusen-bot",
+    "scope": "Personal",
+    "summary": "Bot tracking IPO share lotteries in Japan",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "gentei-ev-bot",
+    "scope": "Personal",
+    "summary": "Bot reminding of lottery sales for limited goods in Japan",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "shift-board",
+    "scope": "Client",
+    "summary": "Freelance attendance and shift product for a business client",
+    "languages": [
+      "JavaScript"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "jxsj-auto-suite",
+    "scope": "Personal",
+    "summary": "Automation toolkit for an MMO game",
+    "languages": [
+      "C#"
+    ],
+    "years": "2016–",
+    "status": "active"
+  },
+  {
+    "name": "care-compass",
+    "scope": "Client",
+    "summary": "Health handbook for the community, on WordPress",
+    "languages": [
+      "PHP"
+    ],
+    "years": "2023–2024",
+    "status": "resting"
+  },
+  {
+    "name": "thn-os",
+    "scope": "Company",
+    "summary": "Internal dashboard and business workers of the company",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "thn-infra",
+    "scope": "Company",
+    "summary": "Data infrastructure and base services of the company",
+    "languages": [
+      "HCL"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "thn-agent-kit",
+    "scope": "Company",
+    "summary": "Agent toolkit shared by the company repos",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "thn-ui-kit",
+    "scope": "Company",
+    "summary": "UI kit shared by the company repos",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "thn-sites",
+    "scope": "Company",
+    "summary": "Brand websites of the company",
+    "languages": null,
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "thn-platforms",
+    "scope": "Company",
+    "summary": "Web and apps for people outside the company",
+    "languages": null,
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "ai-browser-tools",
+    "scope": "Personal",
+    "summary": "Personal project",
+    "languages": null,
+    "years": "2026–",
+    "status": "active"
+  },
+  {
+    "name": "kit-agent",
+    "scope": "Studio",
+    "summary": "Skills and templates for coding agents. Everything lives in files in your repo.",
+    "languages": [
+      "Shell"
+    ],
+    "years": "2026–",
+    "status": "active"
+  }
+]
+

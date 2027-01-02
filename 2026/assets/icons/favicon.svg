@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .chip { fill: #292929 } .dot { fill: #f1f0ed }
+    @media (prefers-color-scheme: dark) { .chip { fill: #f1f0ed } .dot { fill: #202022 } }
+  </style>
+  <rect x="4" y="17" width="12" height="6" fill="#d0c2fe"/>
+  <rect x="48" y="17" width="12" height="6" fill="#e0cb8b"/>
+  <rect x="4" y="29" width="12" height="6" fill="#f8be97"/>
+  <rect x="48" y="29" width="12" height="6" fill="#fdb8b4"/>
+  <rect x="4" y="41" width="12" height="6" fill="#9bdeb9"/>
+  <rect x="48" y="41" width="12" height="6" fill="#86dde7"/>
+  <rect class="chip" x="16" y="8" width="32" height="48"/>
+  <rect class="dot" x="21" y="13" width="6" height="6"/>
+</svg>

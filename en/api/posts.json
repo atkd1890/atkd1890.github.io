@@ -1,0 +1,35 @@
+[
+  {
+    "date": "2026-12-26",
+    "field": "design",
+    "type": "log",
+    "project": "hub",
+    "title": "New home page: one character centre stage, a new scene for every role",
+    "url": "https://atkd1890.github.io/en/posts/new-hub-home/"
+  },
+  {
+    "date": "2026-11-13",
+    "field": "code",
+    "type": "log",
+    "project": "devlog",
+    "title": "First version of the devlog: rebuilt with Eleventy, three languages, search in every post",
+    "url": "https://atkd1890.github.io/en/posts/eleventy-rebuild/"
+  },
+  {
+    "date": "2026-11-12",
+    "field": "code",
+    "type": "deep-dive",
+    "project": "devlog",
+    "title": "Building a GitHub-native portfolio when most of my work is private",
+    "url": "https://atkd1890.github.io/en/posts/github-native-portfolio/"
+  },
+  {
+    "date": "2026-11-08",
+    "field": "design",
+    "type": "log",
+    "project": "hub",
+    "title": "Hub launch: parallax home page, three languages, light and dark",
+    "url": "https://atkd1890.github.io/en/posts/hub-launch/"
+  }
+]
+

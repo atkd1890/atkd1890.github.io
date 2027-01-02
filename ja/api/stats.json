@@ -1,0 +1,40 @@
+{
+  "generated_at": "2027-01-02T02:00:13.385Z",
+  "as_of": {
+    "hub": "2027-01-02T02:00:13.385Z",
+    "devlog": "2027-01-02T02:00:13.385Z"
+  },
+  "shipped": 259,
+  "posts": 4,
+  "commits": 1786,
+  "commits_since": "2026-04-15",
+  "projects": 20,
+  "contributions_12m": 2257,
+  "active_days_12m": 85,
+  "busiest_day": {
+    "date": "2026-12-03",
+    "commits": 172
+  },
+  "commits_by_project": {
+    "hub": 86,
+    "devlog": 82,
+    "ai-lab-mac": 66,
+    "ai-lab-rtx": 2,
+    "etf-signal-bot": 48,
+    "design-system": 5,
+    "kaitori-arb-bot": 10,
+    "ipo-chusen-bot": 13,
+    "gentei-ev-bot": 10,
+    "shift-board": 52,
+    "jxsj-auto-suite": 12,
+    "thn-os": 573,
+    "thn-infra": 216,
+    "thn-agent-kit": 259,
+    "thn-ui-kit": 56,
+    "thn-sites": 138,
+    "thn-platforms": 153,
+    "ai-browser-tools": 4,
+    "kit-agent": 1
+  }
+}
+

@@ -1,0 +1,375 @@
+[
+  {
+    "project": "hub",
+    "id": 10,
+    "date": "2026-12-27",
+    "title": "Tốn ít phút GitHub Actions hơn mà không bỏ lớp kiểm tra nào",
+    "status": "đang dùng"
+  },
+  {
+    "project": "hub",
+    "id": 9,
+    "date": "2026-12-26",
+    "title": "Theme theo hệ thống, lựa chọn giữ trong một lượt ghé",
+    "status": "đang dùng"
+  },
+  {
+    "project": "hub",
+    "id": 8,
+    "date": "2026-12-25",
+    "title": "Hub đổi sang layout Avatar, thêm ba vai, bỏ Covers",
+    "status": "đang dùng"
+  },
+  {
+    "project": "hub",
+    "id": 7,
+    "date": "2026-12-05",
+    "title": "Dependabot tự merge bản minor và patch khi CI xanh",
+    "status": "đang dùng"
+  },
+  {
+    "project": "hub",
+    "id": 6,
+    "date": "2026-11-14",
+    "title": "Persona ATKD giấu mặt, không giấu danh tính",
+    "status": "đang dùng"
+  },
+  {
+    "project": "hub",
+    "id": 5,
+    "date": "2026-11-13",
+    "title": "Đếm click qua /go/ bằng Pages Functions và D1",
+    "status": "đang dùng"
+  },
+  {
+    "project": "hub",
+    "id": 4,
+    "date": "2026-11-12",
+    "title": "Persona thứ 8: ATKD Design",
+    "status": "đã sửa"
+  },
+  {
+    "project": "hub",
+    "id": 3,
+    "date": "2026-11-12",
+    "title": "Script JavaScript Detections của Cloudflare",
+    "status": "đang dùng"
+  },
+  {
+    "project": "hub",
+    "id": 2,
+    "date": "2026-11-12",
+    "title": "Trang colophon",
+    "status": "đang dùng"
+  },
+  {
+    "project": "hub",
+    "id": 1,
+    "date": "2026-11-12",
+    "title": "Bộ test",
+    "status": "đang dùng"
+  },
+  {
+    "project": "devlog",
+    "id": 25,
+    "date": "2026-12-27",
+    "title": "Trạng thái dự án và cây git tự đọc từ GitHub",
+    "status": "đang dùng",
+    "chosen": "Commit cuối quyết định đang làm hay tạm nghỉ, archive trên GitHub là lưu trữ. Trang Dự án thành dòng thời gian, cây git về trang của từng dự án.",
+    "rejected": [
+      "Giữ trạng thái gõ tay",
+      "Vẽ từng commit"
+    ],
+    "cost": "Chỉ lấy loại của PR, không lấy tiêu đề, nên cây kín đáo hơn nhưng kém rõ hơn.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 24,
+    "date": "2026-12-27",
+    "title": "Mỗi tuần đọc commit và PR một lần, dùng cho ba việc",
+    "status": "đang dùng",
+    "chosen": "Một script gom commit và PR từ lượt trước, che tên khách ngay lúc đọc. Claude đề xuất cả ba thứ, mình chọn và duyệt.",
+    "rejected": [
+      "Chạy trên GitHub Actions hay Cloudflare Worker",
+      "Chọn chủ đề theo số dòng hay số commit"
+    ],
+    "cost": "Chỉ chạy khi máy bật, và danh sách từ của khách phải tự bổ sung.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 23,
+    "date": "2026-12-27",
+    "title": "Tốn ít phút GitHub Actions hơn, giữ đủ các lớp kiểm tra",
+    "status": "đang dùng",
+    "chosen": "Để GitHub chờ thay vì giữ máy, chạy việc nhẹ trên máy nhỏ, lấy ảnh chia sẻ từ cache, cập nhật gói mỗi tháng, và thôi gọi site mỗi 6 giờ xem còn sống không.",
+    "rejected": [
+      "Bỏ bớt test hoặc quét secret",
+      "Mở mã nguồn để Actions miễn phí"
+    ],
+    "cost": "Site sập ngoài lúc deploy thì không có gì tự báo. PR chỉ sửa tài liệu không chạy test trình duyệt, nên lỗi giao diện có thể lộ muộn một PR.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 22,
+    "date": "2026-12-27",
+    "title": "Mọi dự án có trang chi tiết",
+    "status": "đang dùng",
+    "chosen": "Đọc tên workflow, tên khâu, số test và mã màu của mọi repo cá nhân và studio, xếp vào một khung chung. Dự án công ty và khách chỉ hiện kiến trúc và con số. Phần không có dữ liệu thì ẩn.",
+    "rejected": [
+      "Khai tay từng dự án",
+      "Hiện cả tên workflow và tên khâu của công ty và khách"
+    ],
+    "cost": "Tên workflow và tên khâu của repo private thành chữ công khai, và mỗi lần dựng gọi GitHub nhiều hơn.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 21,
+    "date": "2026-12-27",
+    "title": "Quyết định của mọi dự án, một khung cho trang dự án",
+    "status": "đang dùng",
+    "chosen": "Đọc số, ngày và tiêu đề của ADR trong mọi repo. Dự án của công ty và của khách chỉ hiện con số. Cách làm site gộp vào trang dự án devlog.",
+    "rejected": [
+      "Lấy cả nội dung quyết định của repo private",
+      "Đếm cả plan của từng việc và quyết định trên Notion"
+    ],
+    "cost": "Tiêu đề giữ nguyên ngôn ngữ trong repo, và quyết định trong repo của organization cập nhật mỗi tuần, chậm hơn repo khác.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 20,
+    "date": "2026-12-27",
+    "title": "Một luật cho mọi repo",
+    "status": "đang dùng",
+    "chosen": "Màu theo phạm vi dự án. Deploy nhận theo tên workflow. Đồ nghề đọc từ file của từng repo, chỉ hiện tên có trong một danh mục chung.",
+    "rejected": [
+      "Khai tay workflow và đồ nghề cho từng repo",
+      "Hiện mọi gói tìm thấy"
+    ],
+    "cost": "Công nghệ chưa có trong danh mục thì không hiện, và workflow deploy đặt tên lạ thì không được đếm.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 19,
+    "date": "2026-12-27",
+    "title": "Một token chỉ đọc cho mọi repo",
+    "status": "đang dùng",
+    "chosen": "Một token chỉ đọc cho mọi repo cá nhân, đọc được cả file, và một token cùng quyền cho studio. Token cho organization của công ty và khách không mở được file code.",
+    "rejected": [
+      "Token riêng cho hub",
+      "Cho đọc cả file code của công ty và khách"
+    ],
+    "cost": "Token lộ thì mất code của các repo cá nhân.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 18,
+    "date": "2026-12-27",
+    "title": "Vào nhánh chính là đã phát hành",
+    "status": "đang dùng",
+    "chosen": "Commit trên nhánh chính là đã phát hành, PR đang mở là chưa. Mọi dự án tính như nhau, không gắn nhãn tay.",
+    "rejected": [
+      "Chờ bản đóng gói trên GitHub",
+      "Chỉ tính PR đã merge"
+    ],
+    "cost": "Ngoài hub và devlog, site không biết bản đó đã chạy ở đâu chưa.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 17,
+    "date": "2026-12-27",
+    "title": "Đếm commit của mọi dự án",
+    "status": "đang dùng",
+    "chosen": "Lấy số commit mỗi ngày mà GitHub tính sẵn cho từng repo. Token vẫn chỉ đọc metadata.",
+    "rejected": [
+      "Cho token đọc được code để tự đếm",
+      "Một chương trình bên ngoài đếm rồi gửi số sang"
+    ],
+    "cost": "Chỉ có số của 52 tuần gần nhất, và tính cả commit của bot.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 16,
+    "date": "2026-12-27",
+    "title": "Việc vận hành về một hệ chung, không có repo riêng",
+    "status": "đang dùng",
+    "chosen": "Chờ hệ chung. Trước mắt, một tác vụ hằng tuần trên máy của mình gợi ý bài, mình chọn và duyệt.",
+    "rejected": [
+      "Tạo repo vận hành riêng cho site này"
+    ],
+    "cost": "Máy tắt thì tuần đó không có gợi ý.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 15,
+    "date": "2026-12-27",
+    "title": "Chỉ việc của khách mới dùng codename",
+    "status": "đang dùng",
+    "chosen": "Repo của mình tự lên site với tên thật. Repo của khách giữ codename, và leak guard chỉ dò tên của chúng.",
+    "rejected": [
+      "Codename cho tất cả, thêm tiền tố theo nhóm"
+    ],
+    "cost": "Mọi người biết tên các repo private của mình.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 14,
+    "date": "2026-12-27",
+    "title": "Devlog có design system riêng",
+    "status": "đã sửa",
+    "chosen": "Vẽ lại từ đầu, một màu cho mỗi lĩnh vực, và chỉ giữ những trang tĩnh hoặc tự gen từ GitHub.",
+    "rejected": [
+      "Giữ design chung, chỉ đổi màu",
+      "Dùng khung trung tính của atkd1890.me"
+    ],
+    "cost": "Phải làm lại toàn bộ lớp giao diện, và từ nay phải tự nuôi hai design system.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 13,
+    "date": "2026-12-05",
+    "title": "Không bắt email noreply nữa",
+    "status": "đang dùng",
+    "chosen": "Chỉ kiểm tra tên tác giả commit.",
+    "rejected": [],
+    "cost": "Muốn mở lại repo thì phải viết lại lịch sử commit trước.",
+    "lookback": "Từ đó tới nay không phải đụng lại."
+  },
+  {
+    "project": "devlog",
+    "id": 12,
+    "date": "2026-12-04",
+    "title": "Mã nguồn private, chỉ bản build là public",
+    "status": "đang dùng",
+    "chosen": "Repo nguồn private, đẩy bản build sang một repo public.",
+    "rejected": [
+      "Giữ một repo, để public",
+      "Dùng tên miền mới"
+    ],
+    "cost": "Mất branch protection và auto-merge của GitHub.",
+    "lookback": "Cách tách hai repo vẫn chạy tốt. Nhưng nó kéo theo hai quyết định cũ phải sửa và một quyết định mới."
+  },
+  {
+    "project": "devlog",
+    "id": 10,
+    "date": "2026-11-13",
+    "title": "Dependabot gộp theo tháng, bản nhỏ tự merge",
+    "status": "đã sửa",
+    "chosen": "Gộp patch và minor, CI xanh thì tự merge. Bản major chờ người.",
+    "rejected": [
+      "Merge tay",
+      "Tắt Dependabot"
+    ],
+    "cost": "Một bản minor lỗi có thể lọt nếu test không bắt được.",
+    "lookback": "Repo chuyển sang private thì mất auto-merge của GitHub, phải viết workflow tự chờ CI. Tới nay 14 PR đã vào main."
+  },
+  {
+    "project": "devlog",
+    "id": 9,
+    "date": "2026-11-12",
+    "title": "Mỗi năm đóng băng một bản site",
+    "status": "đang dùng",
+    "chosen": "Lưu bản build vào một nhánh riêng, mỗi lần deploy ghép vào. Tự chạy ngày 31/12.",
+    "rejected": [
+      "Build lại từ tag mỗi lần deploy",
+      "Lưu bằng artifact, hết hạn sau 90 ngày"
+    ],
+    "cost": "Thêm một mục cấm mới có thể làm bản lưu cũ chặn deploy.",
+    "lookback": "Bản đầu tiên, của năm 2026, đã lưu ngày 27/12 bằng cách chạy tay. Lần tự chạy ngày 31/12 chưa tới."
+  },
+  {
+    "project": "devlog",
+    "id": 8,
+    "date": "2026-11-12",
+    "title": "Tìm kiếm, ảnh chia sẻ và CSP làm sẵn lúc build",
+    "status": "đang dùng",
+    "chosen": "Pagefind, Playwright và thẻ meta, đều chạy lúc build.",
+    "rejected": [
+      "Dịch vụ tìm kiếm có API key",
+      "Một ảnh chung cho cả site"
+    ],
+    "cost": "Build phải cài Chromium.",
+    "lookback": "Không có key hay dịch vụ nào phải gia hạn. Cả lần deploy thường mất 2 phút."
+  },
+  {
+    "project": "devlog",
+    "id": 7,
+    "date": "2026-11-12",
+    "title": "Repo ngoài GitHub: của mình thì import, của khách thì để yên",
+    "status": "đã sửa",
+    "chosen": "Import repo cá nhân, giữ lịch sử. Repo khách hàng đọc qua API.",
+    "rejected": [
+      "Chuyển hết sang GitHub",
+      "Dựng site riêng ngoài GitHub Pages"
+    ],
+    "cost": "Phải tự phân loại từng repo.",
+    "lookback": "Phần đọc qua API chưa làm. Hai giai đoạn đó vẫn dùng dữ liệu mẫu."
+  },
+  {
+    "project": "devlog",
+    "id": 6,
+    "date": "2026-11-12",
+    "title": "Ba ngôn ngữ, mặc định tiếng Việt",
+    "status": "đã sửa",
+    "chosen": "Mỗi ngôn ngữ một trang tĩnh. Không tự chuyển theo trình duyệt.",
+    "rejected": [],
+    "cost": "Chữ giao diện nào cũng phải có đủ ba bản.",
+    "lookback": "Bài dài đầu tiên có đủ ba bản. Bản tiếng Nhật vẫn cần người đọc lại."
+  },
+  {
+    "project": "devlog",
+    "id": 5,
+    "date": "2026-11-12",
+    "title": "Kín đáo, không ẩn danh tuyệt đối",
+    "status": "đã sửa",
+    "chosen": "Chấp nhận nối được danh tính. Giữ kín khách hàng, nơi làm việc, tên repo private.",
+    "rejected": [],
+    "cost": "Viết lại lịch sử git một lần, mọi mã commit đều đổi.",
+    "lookback": "Mức này giữ được. Luật email đi kèm thì không, bỏ sau 23 ngày."
+  },
+  {
+    "project": "devlog",
+    "id": 3,
+    "date": "2026-11-12",
+    "title": "Leak guard là bước build bắt buộc",
+    "status": "đã sửa",
+    "chosen": "Quét bản build trước khi phát hành, khớp là dừng deploy. Log không in giá trị bị khớp.",
+    "rejected": [],
+    "cost": "Bắt nhầm cũng chặn deploy. Không bắt được thứ ngoài danh sách.",
+    "lookback": "Luật cấm email cá nhân trong commit đặt quá chặt, 23 ngày sau phải bỏ. Phần quét nội dung giữ nguyên."
+  },
+  {
+    "project": "devlog",
+    "id": 2,
+    "date": "2026-11-12",
+    "title": "Tên repo private nằm trong secret",
+    "status": "đã thay",
+    "chosen": "File khai báo chỉ nhận null hoặc \"@secret\". Ghi tên thật là build fail.",
+    "rejected": [],
+    "cost": "Thêm một dự án phải làm hai bước.",
+    "lookback": "Quá tay với repo của chính mình: 45 ngày sau chỉ còn áp dụng cho repo của khách."
+  },
+  {
+    "project": "devlog",
+    "id": 1,
+    "date": "2026-11-12",
+    "title": "Site chạy hoàn toàn trên GitHub, dựng bằng Eleventy",
+    "status": "đã sửa",
+    "chosen": "Repo là CMS, Actions là CI, Pages là hosting. Không framework giao diện.",
+    "rejected": [],
+    "cost": "Không có trình soạn thảo kiểu CMS.",
+    "lookback": "81 trên 83 lần deploy xanh, 2 lần còn lại bị huỷ. Sai một điểm: lúc đó mình coi repo public là một phần để khoe, 22 ngày sau phải đổi sang private."
+  }
+]
+

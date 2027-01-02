@@ -1,0 +1,375 @@
+[
+  {
+    "project": "hub",
+    "id": 10,
+    "date": "2026-12-27",
+    "title": "Tốn ít phút GitHub Actions hơn mà không bỏ lớp kiểm tra nào",
+    "status": "in use"
+  },
+  {
+    "project": "hub",
+    "id": 9,
+    "date": "2026-12-26",
+    "title": "Theme theo hệ thống, lựa chọn giữ trong một lượt ghé",
+    "status": "in use"
+  },
+  {
+    "project": "hub",
+    "id": 8,
+    "date": "2026-12-25",
+    "title": "Hub đổi sang layout Avatar, thêm ba vai, bỏ Covers",
+    "status": "in use"
+  },
+  {
+    "project": "hub",
+    "id": 7,
+    "date": "2026-12-05",
+    "title": "Dependabot tự merge bản minor và patch khi CI xanh",
+    "status": "in use"
+  },
+  {
+    "project": "hub",
+    "id": 6,
+    "date": "2026-11-14",
+    "title": "Persona ATKD giấu mặt, không giấu danh tính",
+    "status": "in use"
+  },
+  {
+    "project": "hub",
+    "id": 5,
+    "date": "2026-11-13",
+    "title": "Đếm click qua /go/ bằng Pages Functions và D1",
+    "status": "in use"
+  },
+  {
+    "project": "hub",
+    "id": 4,
+    "date": "2026-11-12",
+    "title": "Persona thứ 8: ATKD Design",
+    "status": "changed"
+  },
+  {
+    "project": "hub",
+    "id": 3,
+    "date": "2026-11-12",
+    "title": "Script JavaScript Detections của Cloudflare",
+    "status": "in use"
+  },
+  {
+    "project": "hub",
+    "id": 2,
+    "date": "2026-11-12",
+    "title": "Trang colophon",
+    "status": "in use"
+  },
+  {
+    "project": "hub",
+    "id": 1,
+    "date": "2026-11-12",
+    "title": "Bộ test",
+    "status": "in use"
+  },
+  {
+    "project": "devlog",
+    "id": 25,
+    "date": "2026-12-27",
+    "title": "Project status and git tree read from GitHub",
+    "status": "in use",
+    "chosen": "The last commit tells active from resting, archiving on GitHub means archived. The projects page became a timeline, and each project has its own git tree.",
+    "rejected": [
+      "Keeping statuses typed by hand",
+      "Drawing every commit"
+    ],
+    "cost": "Only the type of a pull request is read, never its title, so the tree is discreet but says less.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 24,
+    "date": "2026-12-27",
+    "title": "Commits and pull requests are read once a week, for three jobs",
+    "status": "in use",
+    "chosen": "A script collects commits and pull requests since the last round and hides client names as it reads. Claude proposes all three, and I pick and approve.",
+    "rejected": [
+      "Running it on GitHub Actions or a Cloudflare Worker",
+      "Picking topics by lines or number of commits"
+    ],
+    "cost": "It only runs while my machine is on, and the list of client words has to be kept by hand.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 23,
+    "date": "2026-12-27",
+    "title": "Fewer GitHub Actions minutes, every check kept",
+    "status": "in use",
+    "chosen": "Let GitHub do the waiting, run light jobs on a small machine, take share images from a cache, update packages monthly, and stop asking the site every 6 hours whether it is up.",
+    "rejected": [
+      "Dropping tests or the secret scan",
+      "Making the source public to get free minutes"
+    ],
+    "cost": "Nothing reports an outage between deploys. PRs that only touch docs skip the browser tests, so a layout problem can show up one PR later.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 22,
+    "date": "2026-12-27",
+    "title": "Every project has its own page",
+    "status": "in use",
+    "chosen": "Read workflow and step names, test counts and colours of every personal and studio repo into one shared frame. Projects of the company and of clients show their architecture and numbers only. A section without data is hidden.",
+    "rejected": [
+      "Describing each project by hand",
+      "Showing workflow and step names of the company and of clients too"
+    ],
+    "cost": "Workflow and step names of private repos become public, and every build calls GitHub more often.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 21,
+    "date": "2026-12-27",
+    "title": "Decisions of every project, one frame for project pages",
+    "status": "in use",
+    "chosen": "Read the number, date and title of the records in every repo. Company and client projects only show how many there are. How the site is made moved into the devlog’s project page.",
+    "rejected": [
+      "Publishing the full text of records in private repos",
+      "Counting the plan of each task and decisions kept in Notion"
+    ],
+    "cost": "Titles stay in the language of their repo, and decisions in repos of organizations are updated weekly, later than the others.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 20,
+    "date": "2026-12-27",
+    "title": "One rule for every repo",
+    "status": "in use",
+    "chosen": "Colours follow the kind of project. Deploys are told by the name of the workflow. Tools are read from the files of each repo, and only names in a shared catalog are shown.",
+    "rejected": [
+      "Listing workflows and tools by hand for each repo",
+      "Showing every package found"
+    ],
+    "cost": "A technology missing from the catalog stays hidden, and a deploy workflow with an unusual name is not counted.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 19,
+    "date": "2026-12-27",
+    "title": "One read-only token for every repo",
+    "status": "in use",
+    "chosen": "One read-only token for all personal repos, files included, and one with the same rights for the studio. Tokens for company and client organizations cannot open code files.",
+    "rejected": [
+      "A separate token for the hub",
+      "Let it read the code of the company and of clients too"
+    ],
+    "cost": "If the token leaks, the code of the personal repos leaks with it.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 18,
+    "date": "2026-12-27",
+    "title": "On the main branch means released",
+    "status": "in use",
+    "chosen": "Commits on the main branch are released, open pull requests are not. Every project counts the same way, with no labels.",
+    "rejected": [
+      "Wait for packaged releases on GitHub",
+      "Count merged pull requests only"
+    ],
+    "cost": "Beyond the hub and the devlog, the site cannot tell whether a release is running anywhere.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 17,
+    "date": "2026-12-27",
+    "title": "Count the commits of every project",
+    "status": "in use",
+    "chosen": "Use the daily commit counts GitHub already keeps for each repo. The token still reads metadata only.",
+    "rejected": [
+      "Let the token read code and count by itself",
+      "A separate program counts and sends the numbers"
+    ],
+    "cost": "Only the last 52 weeks are available, and commits by bots count too.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 16,
+    "date": "2026-12-27",
+    "title": "Operations go to one shared system, not their own repo",
+    "status": "in use",
+    "chosen": "Wait for the shared system. Until then a weekly task on my own computer suggests posts, and I pick and approve.",
+    "rejected": [
+      "Create an ops repo just for this site"
+    ],
+    "cost": "If the computer is off, that week brings no suggestions.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 15,
+    "date": "2026-12-27",
+    "title": "Only client work goes by a codename",
+    "status": "in use",
+    "chosen": "My own repos appear by themselves, under their real names. Client repos keep a codename, and theirs are the only repo names the leak guard searches for.",
+    "rejected": [
+      "Codenames for everything, with a prefix per group"
+    ],
+    "cost": "Anyone can learn the names of my private repos.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 14,
+    "date": "2026-12-27",
+    "title": "The devlog has its own design system",
+    "status": "changed",
+    "chosen": "Draw it from scratch, one colour per field, and keep only pages that are static or generated from GitHub.",
+    "rejected": [
+      "Keep the shared design and change its colours",
+      "Use the neutral shell of atkd1890.me"
+    ],
+    "cost": "The whole interface had to be rebuilt, and there are now two design systems to maintain.",
+    "lookback": null
+  },
+  {
+    "project": "devlog",
+    "id": 13,
+    "date": "2026-12-05",
+    "title": "Noreply email is no longer required",
+    "status": "in use",
+    "chosen": "Check commit author names only.",
+    "rejected": [],
+    "cost": "Opening the repo again would mean rewriting its history first.",
+    "lookback": "Has not needed another look since."
+  },
+  {
+    "project": "devlog",
+    "id": 12,
+    "date": "2026-12-04",
+    "title": "Private source, only the build is public",
+    "status": "in use",
+    "chosen": "The source repo is private and pushes the build to a public repo.",
+    "rejected": [
+      "Keep one repo, public",
+      "Use a new domain"
+    ],
+    "cost": "GitHub’s branch protection and auto-merge are lost.",
+    "lookback": "Splitting into two repos works well. But it forced changes to two older decisions and a new one."
+  },
+  {
+    "project": "devlog",
+    "id": 10,
+    "date": "2026-11-13",
+    "title": "Dependabot is grouped monthly and small updates merge themselves",
+    "status": "changed",
+    "chosen": "Group patch and minor, merge when CI is green. Major versions wait for a human.",
+    "rejected": [
+      "Merge by hand",
+      "Turn Dependabot off"
+    ],
+    "cost": "A broken minor version can slip through if no test catches it.",
+    "lookback": "Going private removed GitHub’s auto-merge, so a workflow now waits for CI itself. 14 PRs have reached main so far."
+  },
+  {
+    "project": "devlog",
+    "id": 9,
+    "date": "2026-11-12",
+    "title": "Freeze one copy of the site every year",
+    "status": "in use",
+    "chosen": "Keep the build in its own branch and merge it into every deploy. It runs by itself on 31 December.",
+    "rejected": [
+      "Rebuild from the tag on every deploy",
+      "Keep it as an artifact, which expires after 90 days"
+    ],
+    "cost": "A new denylist entry can make an old copy block the deploy.",
+    "lookback": "The first copy, for 2026, was saved on 27 December by a manual run. The automatic run on 31 December is still to come."
+  },
+  {
+    "project": "devlog",
+    "id": 8,
+    "date": "2026-11-12",
+    "title": "Search, share images and CSP are made at build time",
+    "status": "in use",
+    "chosen": "Pagefind, Playwright and a meta tag, all at build time.",
+    "rejected": [
+      "A search service with an API key",
+      "One share image for the whole site"
+    ],
+    "cost": "The build has to install Chromium.",
+    "lookback": "No key or service to renew. A whole deploy usually takes 2 minutes."
+  },
+  {
+    "project": "devlog",
+    "id": 7,
+    "date": "2026-11-12",
+    "title": "Repos outside GitHub: import mine, leave client ones alone",
+    "status": "changed",
+    "chosen": "Import personal repos with their history. Read client repos through an API.",
+    "rejected": [
+      "Move everything to GitHub",
+      "Build a separate site outside GitHub Pages"
+    ],
+    "cost": "Each repo has to be sorted by hand.",
+    "lookback": "The API part is not built yet. Those two periods still use sample data."
+  },
+  {
+    "project": "devlog",
+    "id": 6,
+    "date": "2026-11-12",
+    "title": "Three languages, Vietnamese by default",
+    "status": "changed",
+    "chosen": "One static page per language. No automatic switch based on the browser.",
+    "rejected": [],
+    "cost": "Every interface string needs all three versions.",
+    "lookback": "The first long post has all three. The Japanese version still needs a human read."
+  },
+  {
+    "project": "devlog",
+    "id": 5,
+    "date": "2026-11-12",
+    "title": "Discreet, not fully anonymous",
+    "status": "changed",
+    "chosen": "Accept that the identity can be linked. Keep clients, workplaces and private repo names out.",
+    "rejected": [],
+    "cost": "The git history was rewritten once, so every commit hash changed.",
+    "lookback": "This level has held. The email rule that came with it has not: dropped after 23 days."
+  },
+  {
+    "project": "devlog",
+    "id": 3,
+    "date": "2026-11-12",
+    "title": "The leak guard is a mandatory build step",
+    "status": "changed",
+    "chosen": "Scan the built site before publishing; a match stops the deploy. The log never prints the matched value.",
+    "rejected": [],
+    "cost": "A false positive blocks the deploy too. It cannot catch what is not on the list.",
+    "lookback": "The rule against personal emails in commits was too strict and was dropped after 23 days. The content scan is unchanged."
+  },
+  {
+    "project": "devlog",
+    "id": 2,
+    "date": "2026-11-12",
+    "title": "Private repo names live in a secret",
+    "status": "replaced",
+    "chosen": "The registry only accepts null or \"@secret\". Writing a real name fails the build.",
+    "rejected": [],
+    "cost": "Adding a project takes two steps.",
+    "lookback": "Too strict for my own repos: 45 days later it only applies to client repos."
+  },
+  {
+    "project": "devlog",
+    "id": 1,
+    "date": "2026-11-12",
+    "title": "The whole site runs on GitHub, built with Eleventy",
+    "status": "changed",
+    "chosen": "The repo is the CMS, Actions is the CI, Pages is the hosting. No UI framework.",
+    "rejected": [],
+    "cost": "No CMS-style editor.",
+    "lookback": "81 of 83 deploys were green, the other 2 were cancelled. One thing was wrong: I treated the public repo as part of the showcase, and 22 days later had to make it private."
+  }
+]
+

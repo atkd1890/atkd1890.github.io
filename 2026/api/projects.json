@@ -1,0 +1,195 @@
+[
+  {
+    "name": "hub",
+    "scope": "Personal",
+    "summary": "Trang giới thiệu của mình, atkd1890.me",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "devlog",
+    "scope": "Personal",
+    "summary": "Site bạn đang đọc",
+    "languages": [
+      "JavaScript"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "ai-lab-mac",
+    "scope": "Personal",
+    "summary": "Lab AI cá nhân trên máy Mac",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "ai-lab-rtx",
+    "scope": "Personal",
+    "summary": "Lab AI cá nhân trên máy GPU",
+    "languages": null,
+    "years": "2026",
+    "status": "tạm nghỉ"
+  },
+  {
+    "name": "etf-signal-bot",
+    "scope": "Personal",
+    "summary": "Bot tín hiệu cho tài chính cá nhân",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "design-system",
+    "scope": "Personal",
+    "summary": "Design system dùng chung cho mọi repo trong tài khoản",
+    "languages": [
+      "CSS"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "kaitori-arb-bot",
+    "scope": "Personal",
+    "summary": "Bot so giá mua online với giá thu mua lại ở Nhật",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "ipo-chusen-bot",
+    "scope": "Personal",
+    "summary": "Bot theo dõi lịch bốc thăm mua cổ phiếu IPO ở Nhật",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "gentei-ev-bot",
+    "scope": "Personal",
+    "summary": "Bot nhắc hạn bốc thăm mua hàng giới hạn ở Nhật",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "shift-board",
+    "scope": "Client",
+    "summary": "Chấm công và xếp ca, làm freelance cho một khách hàng doanh nghiệp",
+    "languages": [
+      "JavaScript"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "jxsj-auto-suite",
+    "scope": "Personal",
+    "summary": "Bộ công cụ tự động cho một game MMO",
+    "languages": [
+      "C#"
+    ],
+    "years": "2016–",
+    "status": "đang làm"
+  },
+  {
+    "name": "care-compass",
+    "scope": "Client",
+    "summary": "Sổ tay y tế cho cộng đồng, chạy trên WordPress",
+    "languages": [
+      "PHP"
+    ],
+    "years": "2023–2024",
+    "status": "tạm nghỉ"
+  },
+  {
+    "name": "thn-os",
+    "scope": "Company",
+    "summary": "Dashboard và các worker nghiệp vụ nội bộ của công ty",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "thn-infra",
+    "scope": "Company",
+    "summary": "Hạ tầng dữ liệu và các dịch vụ nền của công ty",
+    "languages": [
+      "HCL"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "thn-agent-kit",
+    "scope": "Company",
+    "summary": "Bộ công cụ cho agent, dùng chung giữa các repo của công ty",
+    "languages": [
+      "Python"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "thn-ui-kit",
+    "scope": "Company",
+    "summary": "Bộ UI dùng chung giữa các repo của công ty",
+    "languages": [
+      "TypeScript"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "thn-sites",
+    "scope": "Company",
+    "summary": "Website giới thiệu của các thương hiệu trong công ty",
+    "languages": null,
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "thn-platforms",
+    "scope": "Company",
+    "summary": "Web và app cho người dùng bên ngoài của công ty",
+    "languages": null,
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "ai-browser-tools",
+    "scope": "Personal",
+    "summary": "Dự án cá nhân",
+    "languages": null,
+    "years": "2026–",
+    "status": "đang làm"
+  },
+  {
+    "name": "kit-agent",
+    "scope": "Studio",
+    "summary": "Skills and templates for coding agents. Everything lives in files in your repo.",
+    "languages": [
+      "Shell"
+    ],
+    "years": "2026–",
+    "status": "đang làm"
+  }
+]
+

@@ -1,0 +1,17 @@
+# atkd1890.io
+> Devlog của một người làm mọi vai: code, design, game, nhạc, truyện, phim.
+
+## Bài
+- [Dựng portfolio trên GitHub khi phần lớn công việc là private](/2026/posts/github-native-portfolio/index.md)
+
+## Dữ liệu
+- [Bài](/2026/api/posts.json)
+- [Dự án](/2026/api/projects.json)
+- [Quyết định](/2026/api/decisions.json)
+- [Phát hành](/2026/api/releases.json)
+- [Số liệu](/2026/api/stats.json)
+
+## Luật dùng
+- Ghi nguồn bằng link bài gốc (CC BY 4.0)
+- Dự án của khách mang codename, đừng đoán tên thật
+

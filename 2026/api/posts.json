@@ -1,0 +1,35 @@
+[
+  {
+    "date": "2026-12-26",
+    "field": "design",
+    "type": "log",
+    "project": "hub",
+    "title": "Trang chủ mới: một nhân vật đứng giữa màn hình, đổi vai thì đổi cảnh",
+    "url": "https://atkd1890.github.io/2026/posts/new-hub-home/"
+  },
+  {
+    "date": "2026-11-13",
+    "field": "code",
+    "type": "log",
+    "project": "devlog",
+    "title": "Devlog bản đầu: dựng lại bằng Eleventy, ba ngôn ngữ, tìm trong mọi bài",
+    "url": "https://atkd1890.github.io/2026/posts/eleventy-rebuild/"
+  },
+  {
+    "date": "2026-11-12",
+    "field": "code",
+    "type": "deep-dive",
+    "project": "devlog",
+    "title": "Dựng portfolio trên GitHub khi phần lớn công việc là private",
+    "url": "https://atkd1890.github.io/2026/posts/github-native-portfolio/"
+  },
+  {
+    "date": "2026-11-08",
+    "field": "design",
+    "type": "log",
+    "project": "hub",
+    "title": "Launch hub: trang chủ parallax, ba ngôn ngữ, sáng và tối",
+    "url": "https://atkd1890.github.io/2026/posts/hub-launch/"
+  }
+]
+
